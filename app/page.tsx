@@ -14,12 +14,15 @@ export default async function Home() {
   const t = getDictionary(lang);
   const { business, garments, gallery, steps } = getContent(lang);
 
-  // Four suits in the grid below; the first women's, men's and kids' suits
-  // also make up the picture at the top.
   const featured = garments.filter((g) => g.popular).slice(0, 4);
-  const pictured = ["salwar-kameez", "kurta-pyjama", "kids-suits"]
-    .map((slug) => garments.find((g) => g.slug === slug))
-    .filter((g) => g !== undefined);
+
+  // The three pictures at the top, in frame order: left, right, then the
+  // one in front in the middle.
+  const pictured = [
+    "/gallery/green-salwar-kameez.jpg",
+    "/gallery/mens-kurta-pyjama.jpg",
+    "/gallery/hero-kurta-model.jpg",
+  ];
 
   return (
     <>
@@ -46,12 +49,12 @@ export default async function Home() {
           {/* Decorative: the same suits are named in text below, so screen
               readers skip this rather than hear them twice. */}
           <div className={styles.collage} aria-hidden="true">
-            {pictured.map((garment, i) => (
+            {pictured.map((src, i) => (
               <div
-                key={garment.slug}
+                key={src}
                 className={`${styles.frame} ${styles[`frame${i}`]}`}
               >
-                <Illustration src={garment.image} alt="" eager />
+                <Illustration src={src} alt="" eager />
               </div>
             ))}
             {/* A few tools left lying about the workroom. */}
