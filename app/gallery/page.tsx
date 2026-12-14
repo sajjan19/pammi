@@ -28,15 +28,6 @@ export default async function GalleryPage() {
 
       <section className="section">
         <div className="container">
-          {/* Drawings shouldn't pass for photos of finished commissions. */}
-          {galleryIsIllustrated && (
-            <p
-              className="notice notice-warn"
-              style={{ maxWidth: "60ch", marginBottom: "var(--sp-7)" }}
-            >
-              {t.gallery.drawingsNotice}
-            </p>
-          )}
 
           <div className={styles.grid}>
             {gallery.map((item) => (
