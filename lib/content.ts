@@ -287,7 +287,7 @@ export const garments: Garment[] = [
     name: "Alterations & Repairs",
     kind: "repair",
     forWho: ["everyone"],
-    image: "/gallery/placeholder-9.svg",
+    image: "/gallery/alterations.jpg",
     price: 15,
     turnaroundDays: 5,
     summary: "Take in, let out, hem or fix any clothes.",
@@ -571,6 +571,12 @@ export const gallery: GalleryItem[] = [
     caption: "Turbans",
     garment: "turbans-patkas",
   },
+  {
+    src: "/gallery/alterations.jpg",
+    alt: "A red suit pinned for alteration on a sewing table, beside a sewing machine, tape measure and scissors",
+    caption: "Alterations & repairs",
+    garment: "repairs",
+  },
 ];
 
 /* ── Examples ──────────────────────────────────────────────── */
@@ -583,7 +589,7 @@ export const gallery: GalleryItem[] = [
 export const examples = [
   {
     id: "hem",
-    image: "/gallery/placeholder-9.svg",
+    image: "/gallery/alterations.jpg",
     title: "Pants too long",
     asked: "New pants that are too long.",
     steps: [
@@ -595,7 +601,7 @@ export const examples = [
   },
   {
     id: "resize",
-    image: "/gallery/placeholder-9.svg",
+    image: "/gallery/alterations.jpg",
     title: "Pants don't fit any more",
     asked: "You lost or gained weight, and your pants are too loose or too tight.",
     steps: [
