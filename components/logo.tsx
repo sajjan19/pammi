@@ -1,8 +1,8 @@
 /**
- * The brand mark: "PP" in a pink disc, underlined with a row of gold
+ * The brand mark: "PB" in a pink disc, underlined with a row of gold
  * stitches, the needle still threaded at the end of the line.
  *
- * Drawn inline rather than loaded as an image so "PP" can use the site's own
+ * Drawn inline rather than loaded as an image so "PB" can use the site's own
  * serif. The browser-tab version is app/icon.svg — keep the two in step.
  */
 export function Logo({ size = 26 }: { size?: number }) {
@@ -33,7 +33,7 @@ export function Logo({ size = 26 }: { size?: number }) {
         fontWeight="600"
         fill="#fdf8f0"
       >
-        PP
+        PB
       </text>
       <path
         d="M19 69H41"

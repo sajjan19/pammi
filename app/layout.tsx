@@ -53,7 +53,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: {
       default: `${business.name} — ${business.tagline}`,
       // Inner pages use the short name: browser tabs cut long titles off,
-      // and "Gallery — Pammi Penji" survives that better.
+      // and "Gallery — Pammi Bhenji" survives that better.
       template: `%s — ${business.shortName}`,
     },
     description: business.intro,

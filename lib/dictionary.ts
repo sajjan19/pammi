@@ -127,7 +127,7 @@ const en = {
   about: {
     title: "Meet Pammi",
     lede: (fullName: string) =>
-      `${fullName}.\nEveryone calls her Pammi Penji.`,
+      `${fullName}.\nEveryone calls her Pammi Bhenji.`,
     factsTitle: "A little more about her",
   },
 
@@ -252,7 +252,7 @@ const en = {
     updated: "Last update",
     neededBy: "Needed by",
     price: "Price",
-    message: "Message from Pammi Penji",
+    message: "Message from Pammi Bhenji",
     questions: "Questions? Contact her with your order number.",
     contact: "Contact",
     missing: "Please enter your order number and email.",

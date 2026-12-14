@@ -16,7 +16,7 @@
   min-height: 72px;
 }
 
-/* The brand never wraps — "Pammi Penji" over its trade line is short enough
+/* The brand never wraps — "Pammi Bhenji" over its trade line is short enough
    to sit beside the buttons even on a small phone. */
 .brand {
   display: inline-flex;
@@ -34,7 +34,7 @@
   flex-shrink: 0;
 }
 
-/* The name as a lockup: "Pammi Penji" large, the trade small beneath. */
+/* The name as a lockup: "Pammi Bhenji" large, the trade small beneath. */
 .brandText {
   display: flex;
   flex-direction: column;

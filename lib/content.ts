@@ -19,14 +19,14 @@
 import type { IconName } from "@/components/icon";
 
 export const business = {
-  name: "Pammi Penji's Tailoring & Alterations",
+  name: "Pammi Bhenji's Tailoring & Alterations",
   /**
    * The name as a logo lockup: `shortName` large, `trade` small underneath.
    * Shown in the header and footer. `shortName` alone also goes in tab
    * titles, where the full name gets cut off. Both stay in English in
    * Punjabi mode — they're the business's name, as on the logo.
    */
-  shortName: "Pammi Penji",
+  shortName: "Pammi Bhenji",
   trade: "Tailoring & Alterations",
   /** Her full name. "Pammi" is what everyone calls her. */
   tailor: "Parmjit Kaur Sajjan",

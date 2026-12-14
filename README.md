@@ -1,4 +1,4 @@
-# Pammi Penji's Tailoring & Alterations
+# Pammi Bhenji's Tailoring & Alterations
 
 A website and custom-order app for a tailoring business whose main work is
 Punjabi clothes: suits for women (salwar kameez, Patiala, Anarkali, sharara
