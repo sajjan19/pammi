@@ -87,8 +87,16 @@
 }
 
 .withIcon svg {
-  color: var(--gold-soft);
   flex-shrink: 0;
+}
+
+/* Blue for email, green for phone — the colours people know them by. */
+.mailIcon {
+  color: #5fa8f5;
+}
+
+.phoneIcon {
+  color: #4cc479;
 }
 
 .list a:hover {

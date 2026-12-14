@@ -54,7 +54,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
               {!isPlaceholder(business.email) && (
                 <li>
                   <a href={`mailto:${business.email}`} className={styles.withIcon}>
-                    <Icon name="mail" size={18} />
+                    <Icon name="mail" size={18} className={styles.mailIcon} />
                     {business.email}
                   </a>
                 </li>
@@ -65,7 +65,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
                     href={`tel:${business.phone.replace(/\s/g, "")}`}
                     className={styles.withIcon}
                   >
-                    <Icon name="phone" size={18} />
+                    <Icon name="phone" size={18} className={styles.phoneIcon} />
                     {business.phone}
                   </a>
                 </li>
