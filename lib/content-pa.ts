@@ -250,7 +250,7 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     alt: "ਲੰਮੇ ਅਨਾਰਕਲੀ ਸੂਟ ਦਾ ਚਿੱਤਰ",
     caption: "ਅਨਾਰਕਲੀ",
   },
-  "/gallery/placeholder-4.svg": {
+  "/gallery/sharara-suit.jpg": {
     alt: "ਸ਼ਰਾਰਾ ਸੂਟ ਦਾ ਚਿੱਤਰ",
     caption: "ਸ਼ਰਾਰਾ ਸੂਟ",
   },
@@ -258,7 +258,7 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     alt: "ਏ-ਲਾਈਨ ਕੁੜਤੀ ਦਾ ਚਿੱਤਰ",
     caption: "ਕੁੜਤੀ",
   },
-  "/gallery/placeholder-6.svg": {
+  "/gallery/palazzo-suit.jpg": {
     alt: "ਪਲਾਜ਼ੋ ਸੂਟ ਦਾ ਚਿੱਤਰ",
     caption: "ਪਲਾਜ਼ੋ ਸੂਟ",
   },
