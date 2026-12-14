@@ -218,9 +218,13 @@ export const policiesPa = [
 
 /** Keyed by image path — see `gallery` in lib/content.ts. */
 export const galleryPa: Record<string, { alt: string; caption: string }> = {
-  "/gallery/green-patiala-suit.jpg": {
-    alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਹਰਾ ਪਟਿਆਲਾ ਸੂਟ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਪੁਤਲੇ ਉੱਤੇ",
-    caption: "ਹਰਾ ਪਟਿਆਲਾ ਸੂਟ",
+  "/gallery/green-salwar-kameez.jpg": {
+    alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਹਰਾ ਸਲਵਾਰ ਕਮੀਜ਼ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਪੁਤਲੇ ਉੱਤੇ",
+    caption: "ਹਰਾ ਸਲਵਾਰ ਕਮੀਜ਼",
+  },
+  "/gallery/anarkali.jpg": {
+    alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਲੰਮਾ ਅਨਾਰਕਲੀ ਸੂਟ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਪੁਤਲੇ ਉੱਤੇ",
+    caption: "ਅਨਾਰਕਲੀ",
   },
   "/gallery/placeholder-1.svg": {
     alt: "ਕਢਾਈ ਵਾਲੇ ਸਲਵਾਰ ਕਮੀਜ਼ ਦਾ ਚਿੱਤਰ",

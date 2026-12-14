@@ -512,10 +512,16 @@ export const galleryIsIllustrated = true;
 
 export const gallery: GalleryItem[] = [
   {
-    src: "/gallery/green-patiala-suit.jpg",
-    alt: "A green Patiala suit with gold embroidery and a matching dupatta, on a dress form in a sewing room",
-    caption: "Green Patiala suit",
-    garment: "patiala-suit",
+    src: "/gallery/green-salwar-kameez.jpg",
+    alt: "A green salwar kameez with gold embroidery and a matching dupatta, on a dress form in a sewing room",
+    caption: "Green salwar kameez",
+    garment: "salwar-kameez",
+  },
+  {
+    src: "/gallery/anarkali.jpg",
+    alt: "A floor-length plum and green Anarkali with gold embroidery and a sheer dupatta, on a dress form in a sewing room",
+    caption: "Anarkali",
+    garment: "anarkali",
   },
   {
     src: "/gallery/placeholder-1.svg",
