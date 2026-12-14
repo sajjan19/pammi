@@ -247,8 +247,8 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     caption: "ਮਰਦਾਂ ਦਾ ਕੁੜਤਾ ਪਜਾਮਾ",
   },
   "/gallery/kids-punjabi-suit.jpg": {
-    alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਬੱਚਿਆਂ ਦਾ ਪੰਜਾਬੀ ਸੂਟ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਛੋਟੇ ਪੁਤਲੇ ਉੱਤੇ",
-    caption: "ਬੱਚਿਆਂ ਦਾ ਸੂਟ",
+    alt: "ਛੋਟੇ ਪੁਤਲਿਆਂ ਉੱਤੇ ਦੁਪੱਟੇ ਵਾਲਾ ਕੁੜੀਆਂ ਦਾ ਪੰਜਾਬੀ ਸੂਟ ਅਤੇ ਜਾਕਟ ਵਾਲਾ ਮੁੰਡਿਆਂ ਦਾ ਕੁੜਤਾ ਪਜਾਮਾ",
+    caption: "ਬੱਚਿਆਂ ਦੇ ਸੂਟ",
   },
   "/gallery/placeholder-1.svg": {
     alt: "ਕਢਾਈ ਵਾਲੇ ਸਲਵਾਰ ਕਮੀਜ਼ ਦਾ ਚਿੱਤਰ",

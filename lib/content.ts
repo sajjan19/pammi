@@ -550,8 +550,8 @@ export const gallery: GalleryItem[] = [
   },
   {
     src: "/gallery/kids-punjabi-suit.jpg",
-    alt: "A child's Punjabi suit with gold embroidery and a sheer dupatta, on a small dress form in a sewing room",
-    caption: "Kids' suit",
+    alt: "A girl\'s Punjabi suit with a dupatta and a boy\'s kurta pyjama with a waistcoat, on small dress forms in a sewing room",
+    caption: "Kids\' suits",
     garment: "kids-suits",
   },
   {
