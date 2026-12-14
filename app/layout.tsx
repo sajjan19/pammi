@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import {
-  Cormorant_Garamond,
-  Karla,
+  Lato,
   Noto_Sans_Gurmukhi,
   Noto_Serif_Gurmukhi,
+  Playfair_Display,
 } from "next/font/google";
 import "./globals.css";
 import { getDictionary } from "@/lib/dictionary";
@@ -13,17 +13,20 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { StickyOrder } from "@/components/sticky-order";
 
-// A soft old-style serif — it reads as handmade rather than corporate.
-const serif = Cormorant_Garamond({
+// A classic high-contrast serif for headings and her name, like a fashion
+// magazine's.
+const serif = Playfair_Display({
   variable: "--font-serif",
   subsets: ["latin"],
   weight: ["400", "500", "600"],
   display: "swap",
 });
 
-const sans = Karla({
+// A plain, friendly sans for everything else.
+const sans = Lato({
   variable: "--font-sans",
   subsets: ["latin"],
+  weight: ["400", "700"],
   display: "swap",
 });
 
