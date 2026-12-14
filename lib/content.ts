@@ -514,7 +514,7 @@ export const gallery: GalleryItem[] = [
   {
     src: "/gallery/green-salwar-kameez.jpg",
     alt: "A green salwar kameez with gold embroidery and a matching dupatta, on a dress form in a sewing room",
-    caption: "Green salwar kameez",
+    caption: "Salwar kameez",
     garment: "salwar-kameez",
   },
   {

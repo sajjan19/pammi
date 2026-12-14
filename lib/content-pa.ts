@@ -220,7 +220,7 @@ export const policiesPa = [
 export const galleryPa: Record<string, { alt: string; caption: string }> = {
   "/gallery/green-salwar-kameez.jpg": {
     alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਹਰਾ ਸਲਵਾਰ ਕਮੀਜ਼ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਪੁਤਲੇ ਉੱਤੇ",
-    caption: "ਹਰਾ ਸਲਵਾਰ ਕਮੀਜ਼",
+    caption: "ਸਲਵਾਰ ਕਮੀਜ਼",
   },
   "/gallery/anarkali.jpg": {
     alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਲੰਮਾ ਅਨਾਰਕਲੀ ਸੂਟ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਪੁਤਲੇ ਉੱਤੇ",
