@@ -127,7 +127,7 @@ const en = {
   about: {
     title: "Meet Pammi",
     lede: (fullName: string) =>
-      `${fullName}.\nEveryone calls her Pammi Bhenji.`,
+      `${fullName}\nਪਰਮਜੀਤ ਕੌਰ ਸੱਜਣ\nEveryone calls her Pammi Bhenji.`,
     factsTitle: "A little more about her",
   },
 
