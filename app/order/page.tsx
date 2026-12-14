@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { getDictionary } from "@/lib/dictionary";
 import { getLang } from "@/lib/i18n-server";
 import { PageHeader } from "@/components/page-header";
@@ -26,6 +27,12 @@ export default async function OrderPage({
 
       <section className="section">
         <div className="container-narrow">
+          {/* For anyone who came here looking for an order they've already
+              placed: one tap to the right page. */}
+          <p className="notice" style={{ marginBottom: "var(--sp-6)" }}>
+            <Link href="/status">{t.contact.alreadyOrdered} →</Link>
+          </p>
+
           {/* Deliberately not keyed on the language: switching mid-form
               re-labels it in place and keeps everything already typed. */}
           <OrderForm lang={lang} initialGarment={garment} />
