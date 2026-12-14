@@ -300,7 +300,7 @@ export const garments: Garment[] = [
     name: "Alterations & Repairs",
     kind: "repair",
     forWho: ["everyone"],
-    image: "/gallery/alterations.jpg",
+    image: "/gallery/alterations-everyday.jpg",
     price: 15,
     turnaroundDays: 5,
     summary: "Take in, let out, hem or fix any clothes.",
@@ -591,6 +591,12 @@ export const gallery: GalleryItem[] = [
     garment: "parnas",
   },
   {
+    src: "/gallery/alterations-everyday.jpg",
+    alt: "A sewing room with jeans being hemmed, trousers, shirts, a coat and a blazer waiting for alterations",
+    caption: "Jeans, coats and everyday clothes",
+    garment: "repairs",
+  },
+  {
     src: "/gallery/alterations.jpg",
     alt: "A red suit pinned for alteration on a sewing table, beside a sewing machine, tape measure and scissors",
     caption: "Alterations & repairs",
@@ -608,7 +614,7 @@ export const gallery: GalleryItem[] = [
 export const examples = [
   {
     id: "hem",
-    image: "/gallery/alterations.jpg",
+    image: "/gallery/alterations-everyday.jpg",
     title: "Pants too long",
     asked: "New pants that are too long.",
     steps: [
@@ -620,7 +626,7 @@ export const examples = [
   },
   {
     id: "resize",
-    image: "/gallery/alterations.jpg",
+    image: "/gallery/alterations-everyday.jpg",
     title: "Pants don't fit any more",
     asked: "You lost or gained weight, and your pants are too loose or too tight.",
     steps: [

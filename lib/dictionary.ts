@@ -19,7 +19,7 @@ const en = {
   },
 
   meta: {
-    services: "What she makes",
+    services: "Suits, alterations & repairs",
     gallery: "Gallery",
     measuring: "Measuring",
     about: "About",
@@ -29,7 +29,7 @@ const en = {
   },
 
   nav: {
-    services: "What she makes",
+    services: "Services",
     gallery: "Gallery",
     measuring: "Measuring",
     about: "About",
@@ -69,7 +69,7 @@ const en = {
   },
 
   services: {
-    title: "What she makes",
+    title: "Suits, alterations & repairs",
     lede: "Everything is made to fit you.",
     alsoCalled: (names: string) => `Also called ${names}`,
     price: "Price",
@@ -274,7 +274,7 @@ const pa: Dictionary = {
   },
 
   meta: {
-    services: "ਕੀ ਬਣਦਾ ਹੈ",
+    services: "ਸੂਟ, ਬਦਲਾਅ ਅਤੇ ਮੁਰੰਮਤ",
     gallery: "ਗੈਲਰੀ",
     measuring: "ਨਾਪ",
     about: "ਸਾਡੇ ਬਾਰੇ",
@@ -284,7 +284,7 @@ const pa: Dictionary = {
   },
 
   nav: {
-    services: "ਕੀ ਬਣਦਾ ਹੈ",
+    services: "ਸੇਵਾਵਾਂ",
     gallery: "ਗੈਲਰੀ",
     measuring: "ਨਾਪ",
     about: "ਸਾਡੇ ਬਾਰੇ",
@@ -324,7 +324,7 @@ const pa: Dictionary = {
   },
 
   services: {
-    title: "ਕੀ ਬਣਦਾ ਹੈ",
+    title: "ਸੂਟ, ਬਦਲਾਅ ਅਤੇ ਮੁਰੰਮਤ",
     lede: "ਹਰ ਚੀਜ਼ ਤੁਹਾਡੇ ਮੇਚ ਦੀ ਬਣਦੀ ਹੈ।",
     alsoCalled: (names: string) => `ਇਸਨੂੰ ${names} ਵੀ ਕਹਿੰਦੇ ਹਨ`,
     price: "ਕੀਮਤ",

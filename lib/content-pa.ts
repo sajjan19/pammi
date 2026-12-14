@@ -222,6 +222,10 @@ export const policiesPa = [
 
 /** Keyed by image path — see `gallery` in lib/content.ts. */
 export const galleryPa: Record<string, { alt: string; caption: string }> = {
+  "/gallery/alterations-everyday.jpg": {
+    alt: "ਸਿਲਾਈ ਵਾਲਾ ਕਮਰਾ ਜਿੱਥੇ ਜੀਨਾਂ ਦੀ ਤੁਰਪਾਈ ਹੋ ਰਹੀ ਹੈ, ਨਾਲ ਪੈਂਟਾਂ, ਕਮੀਜ਼ਾਂ, ਕੋਟ ਅਤੇ ਬਲੇਜ਼ਰ ਬਦਲਾਅ ਲਈ",
+    caption: "ਜੀਨਾਂ, ਕੋਟ ਅਤੇ ਰੋਜ਼ਾਨਾ ਕੱਪੜੇ",
+  },
   "/gallery/parnas.jpg": {
     alt: "ਸਿਲਾਈ ਮੇਜ਼ ਉੱਤੇ ਨੀਲੇ, ਲਾਲ, ਹਰੇ ਅਤੇ ਪੀਲੇ ਖ਼ਾਨਿਆਂ ਵਾਲੇ ਤਹਿ ਕੀਤੇ ਸੂਤੀ ਪਰਨੇ",
     caption: "ਪਰਨੇ",
