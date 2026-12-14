@@ -1,9 +1,8 @@
 import Link from "next/link";
-import { galleryIsIllustrated } from "@/lib/content";
+import { isPlaceholder } from "@/lib/content";
 import { getDictionary } from "@/lib/dictionary";
 import { getLang } from "@/lib/i18n-server";
 import { getContent } from "@/lib/localize";
-import { GalleryTile } from "@/components/gallery-tile";
 import { StepsNeedle } from "@/components/steps-needle";
 import { Icon } from "@/components/icon";
 import { Illustration } from "@/components/illustration";
@@ -12,9 +11,7 @@ import styles from "./page.module.css";
 export default async function Home() {
   const lang = await getLang();
   const t = getDictionary(lang);
-  const { business, garments, gallery, steps } = getContent(lang);
-
-  const featured = garments.filter((g) => g.popular).slice(0, 4);
+  const { business, garments, steps } = getContent(lang);
 
   // The three pictures at the top, in frame order: left, right, then the
   // one in front in the middle.
@@ -80,8 +77,10 @@ export default async function Home() {
         <div className="container">
           <h2 className={styles.sectionTitle}>{t.home.makesTitle}</h2>
 
+          {/* Everything she makes, once: suits first, then turbans and
+              alterations. Each card shows how long it takes. */}
           <div className={styles.garmentGrid}>
-            {featured.map((garment) => (
+            {garments.map((garment) => (
               <Link
                 key={garment.slug}
                 href={`/services#${garment.slug}`}
@@ -98,11 +97,7 @@ export default async function Home() {
             ))}
           </div>
 
-          <p className={styles.after}>
-            <Link href="/services" className="btn btn-outline btn-sm">
-              {t.home.seeAll}
-            </Link>
-          </p>
+          <p className={styles.turnaroundNote}>{t.home.turnaroundNote}</p>
         </div>
       </section>
 
@@ -134,28 +129,6 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="container">
-          <h2 className={styles.sectionTitle}>
-            {galleryIsIllustrated
-              ? t.home.galleryTitleDrawn
-              : t.home.galleryTitleReal}
-          </h2>
-
-          <div className={styles.strip}>
-            {gallery.slice(0, 4).map((item) => (
-              <GalleryTile key={item.src} item={item} />
-            ))}
-          </div>
-
-          <p className={styles.after}>
-            <Link href="/gallery" className="btn btn-outline btn-sm">
-              {t.home.viewGallery}
-            </Link>
-          </p>
-        </div>
-      </section>
-
       <section className={styles.band}>
         <div className="container">
           <h2 className={styles.bandTitle}>{t.home.bandTitle}</h2>
@@ -167,6 +140,23 @@ export default async function Home() {
             <Link href="/measuring" className="btn btn-outline">
               {t.home.howMeasuring}
             </Link>
+          </div>
+
+          {/* Tap to call or email, so a question never needs the form. */}
+          <p className={styles.bandContact}>
+            <strong>{t.home.questions}</strong> {t.home.callOrEmail}
+          </p>
+          <div className={styles.bandContactLinks}>
+            {business.phone && (
+              <a href={`tel:${business.phone.replace(/\D/g, "")}`}>
+                <Icon name="phone" size={18} /> {business.phone}
+              </a>
+            )}
+            {!isPlaceholder(business.email) && (
+              <a href={`mailto:${business.email}`}>
+                <Icon name="mail" size={18} /> {business.email}
+              </a>
+            )}
           </div>
         </div>
       </section>

@@ -9,7 +9,7 @@ import styles from "./site-footer.module.css";
 
 export function SiteFooter({ lang }: { lang: Lang }) {
   const t = getDictionary(lang);
-  const { business, garments } = getContent(lang);
+  const { business } = getContent(lang);
   const whatsapp = whatsappUrl();
   const instagram = instagramUrl();
 
@@ -29,34 +29,8 @@ export function SiteFooter({ lang }: { lang: Lang }) {
           </div>
 
           <div>
-            <p className={styles.heading}>{t.footer.stitching}</p>
-            <ul className={styles.list}>
-              {garments.slice(0, 5).map((garment) => (
-                <li key={garment.slug}>
-                  <Link href={`/services#${garment.slug}`}>{garment.name}</Link>
-                </li>
-              ))}
-              <li>
-                <Link href="/services">{t.footer.seeAll}</Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
             <p className={styles.heading}>{t.footer.getInTouch}</p>
             <ul className={styles.list}>
-              <li>
-                <Link href="/order">{t.footer.startOrder}</Link>
-              </li>
-              <li>
-                <Link href="/about">{t.nav.about}</Link>
-              </li>
-              <li>
-                <Link href="/contact">{t.nav.contact}</Link>
-              </li>
-              <li>
-                <Link href="/status">{t.footer.checkOrder}</Link>
-              </li>
               {!isPlaceholder(business.email) && (
                 <li>
                   <a href={`mailto:${business.email}`} className={styles.withIcon}>
@@ -90,6 +64,21 @@ export function SiteFooter({ lang }: { lang: Lang }) {
                   </a>
                 </li>
               )}
+            </ul>
+          </div>
+
+          <div>
+            <p className={styles.heading}>{t.footer.more}</p>
+            <ul className={styles.list}>
+              <li>
+                <Link href="/status">{t.footer.checkOrder}</Link>
+              </li>
+              <li>
+                <Link href="/about">{t.nav.about}</Link>
+              </li>
+              <li>
+                <Link href="/contact">{t.nav.contact}</Link>
+              </li>
             </ul>
           </div>
         </div>

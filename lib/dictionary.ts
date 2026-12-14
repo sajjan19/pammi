@@ -42,10 +42,8 @@ const en = {
   },
 
   footer: {
-    stitching: "Stitching",
-    seeAll: "See everything",
     getInTouch: "Get in touch",
-    startOrder: "Start an order",
+    more: "More",
     checkOrder: "Check your order",
     admin: "Admin",
   },
@@ -60,14 +58,14 @@ const en = {
     heroLine1: "Every kind of suit,",
     heroLine2: "made to fit you",
     seeWork: "See her work",
-    makesTitle: "Punjabi suits, made for you",
-    seeAll: "See everything she makes",
-    galleryTitleDrawn: "A few things she makes",
-    galleryTitleReal: "Some of her work",
-    viewGallery: "See the gallery",
+    makesTitle: "What she makes",
+    turnaroundNote:
+      "Days count from your fitting, once she has your fabric. Wedding and festival season can take longer.",
     bandTitle: "No tape measure needed",
-    bandText: "She measures you in person. Ordering takes five minutes.",
+    bandText: "She measures you in person in South Vancouver. Ordering takes five minutes.",
     howMeasuring: "How measuring works",
+    questions: "Questions?",
+    callOrEmail: "Call or email her.",
   },
 
   services: {
@@ -299,10 +297,8 @@ const pa: Dictionary = {
   },
 
   footer: {
-    stitching: "ਸਿਲਾਈ",
-    seeAll: "ਸਭ ਕੁਝ ਦੇਖੋ",
     getInTouch: "ਸੰਪਰਕ ਕਰੋ",
-    startOrder: "ਆਰਡਰ ਦਿਓ",
+    more: "ਹੋਰ",
     checkOrder: "ਆਪਣਾ ਆਰਡਰ ਦੇਖੋ",
     admin: "ਐਡਮਿਨ",
   },
@@ -317,14 +313,14 @@ const pa: Dictionary = {
     heroLine1: "ਤੁਹਾਡੇ ਮੇਚ ਦੇ",
     heroLine2: "ਪੰਜਾਬੀ ਸੂਟ",
     seeWork: "ਕੰਮ ਦੇਖੋ",
-    makesTitle: "ਤੁਹਾਡੇ ਲਈ ਬਣੇ ਪੰਜਾਬੀ ਸੂਟ",
-    seeAll: "ਸਾਰਾ ਕੰਮ ਦੇਖੋ",
-    galleryTitleDrawn: "ਕੁਝ ਨਮੂਨੇ",
-    galleryTitleReal: "ਉਨ੍ਹਾਂ ਦਾ ਕੁਝ ਕੰਮ",
-    viewGallery: "ਗੈਲਰੀ ਦੇਖੋ",
+    makesTitle: "ਉਹ ਕੀ ਬਣਾਉਂਦੇ ਹਨ",
+    turnaroundNote:
+      "ਦਿਨ ਫਿਟਿੰਗ ਤੋਂ ਗਿਣੇ ਜਾਂਦੇ ਹਨ, ਜਦੋਂ ਕੱਪੜਾ ਉਨ੍ਹਾਂ ਕੋਲ ਹੋਵੇ। ਵਿਆਹਾਂ ਅਤੇ ਤਿਉਹਾਰਾਂ ਦੇ ਮੌਸਮ ਵਿੱਚ ਵੱਧ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।",
     bandTitle: "ਨਾਪ ਲੈਣ ਦੀ ਲੋੜ ਨਹੀਂ",
-    bandText: "ਪੰਮੀ ਜੀ ਆਪ ਤੁਹਾਡਾ ਨਾਪ ਲੈਂਦੇ ਹਨ। ਆਰਡਰ ਦੇਣ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਲੱਗਦੇ ਹਨ।",
+    bandText: "ਪੰਮੀ ਜੀ ਸਾਊਥ ਵੈਨਕੂਵਰ ਵਿੱਚ ਆਪ ਤੁਹਾਡਾ ਨਾਪ ਲੈਂਦੇ ਹਨ। ਆਰਡਰ ਦੇਣ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਲੱਗਦੇ ਹਨ।",
     howMeasuring: "ਨਾਪ ਬਾਰੇ",
+    questions: "ਕੋਈ ਸਵਾਲ?",
+    callOrEmail: "ਫ਼ੋਨ ਜਾਂ ਈਮੇਲ ਕਰੋ।",
   },
 
   services: {

@@ -27,6 +27,7 @@ export default async function ServicesPage() {
 
       <section className="section">
         <div className="container">
+          <p className={styles.turnaroundNote}>{t.home.turnaroundNote}</p>
           <div className={styles.list}>
             {garments.map((garment) => (
               <article key={garment.slug} id={garment.slug} className={styles.item}>

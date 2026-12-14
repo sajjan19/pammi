@@ -186,18 +186,14 @@
   margin: 0 0 var(--sp-7);
 }
 
-/* The single button under a grid of cards. */
-.after {
-  margin: var(--sp-6) 0 0;
-}
-
 /* ── Garment cards ────────────────────────── */
 
-/* Four suits: four across on a wide screen, two by two on a phone. */
+/* All nine things she makes: three by three on a wide screen, two across
+   on a tablet or phone. */
 .garmentGrid {
   display: grid;
   gap: var(--sp-5);
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
 }
 
 @media (max-width: 900px) {
@@ -209,13 +205,12 @@
 
 /* Smaller cards on a phone, so two fit side by side. */
 @media (max-width: 560px) {
-  .garmentCard {
+  .garmentGrid .garmentCard {
     padding: var(--sp-4);
   }
 
   .garmentCard .garmentArt {
     margin: calc(var(--sp-4) * -1) calc(var(--sp-4) * -1) var(--sp-3);
-    aspect-ratio: 1 / 1;
   }
 
   .garmentCard .garmentName {
@@ -253,7 +248,9 @@
    card's own padding. */
 .garmentArt {
   margin: calc(var(--sp-6) * -1) calc(var(--sp-6) * -1) var(--sp-5);
-  aspect-ratio: 5 / 4;
+  /* 3:4 everywhere a suit is shown (here, What she makes, the gallery),
+     matching the photos, so nothing is cropped differently page to page. */
+  aspect-ratio: 3 / 4;
   overflow: hidden;
   background: var(--cream);
   border-bottom: 1px solid var(--border);
@@ -264,7 +261,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 45%;
+  object-position: center 30%;
   transition: transform 0.4s ease;
 }
 
@@ -402,26 +399,12 @@
 
 /* ── Gallery strip ────────────────────────── */
 
-/* Same grid as the suits above: four across, or two by two on a phone. */
-.strip {
-  display: grid;
-  gap: var(--sp-5);
-  grid-template-columns: repeat(4, 1fr);
-}
-
-@media (max-width: 900px) {
-  .strip {
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--sp-3);
-  }
-}
-
 /* ── Closing band ─────────────────────────── */
 
-/* The pink tint, so it stands apart from the dark footer below and keeps
-   the sections alternating. */
+/* The plain background with a stitched seam on top: How it works above
+   it is tinted, so the sections keep alternating. */
 .band {
-  background: var(--cream);
+  background: transparent;
   border-top: var(--seam);
   color: var(--char);
   padding: var(--sp-8) 0;
@@ -453,4 +436,43 @@
   gap: var(--sp-3);
   justify-content: start;
   margin-top: var(--sp-7);
+}
+
+/* Under the What she makes grid: when the days start counting. */
+.turnaroundNote {
+  margin: var(--sp-5) 0 0;
+  max-width: 60ch;
+  font-size: 0.9375rem;
+  color: var(--slate);
+}
+
+.bandContact {
+  margin: var(--sp-7) 0 var(--sp-3);
+  color: var(--slate);
+}
+
+/* Big tap targets for calling or emailing on a phone. */
+.bandContactLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+.bandContactLinks a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--char);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.bandContactLinks a:hover {
+  border-color: var(--wine);
+  color: var(--wine);
 }

@@ -319,7 +319,7 @@ export const steps: { icon: IconName; title: string; body: string }[] = [
   {
     icon: "tape",
     title: "Get measured",
-    body: "Bring your fabric. She measures you in person.",
+    body: "Bring your fabric. She measures you in person in South Vancouver.",
   },
   {
     icon: "hanger",
