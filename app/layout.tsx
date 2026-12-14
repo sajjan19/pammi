@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import {
   DM_Sans,
-  Fraunces,
+  Gloock,
   Noto_Sans_Gurmukhi,
   Noto_Serif_Gurmukhi,
 } from "next/font/google";
@@ -14,12 +14,12 @@ import { SiteFooter } from "@/components/site-footer";
 import { StickyOrder } from "@/components/sticky-order";
 
 // A warm, soft serif for headings and her name.
-// Loaded with its "wonky" and "soft" axes so both can be turned off in
-// globals.css: left on, large headings get tilted, quirky f, h and n.
-const serif = Fraunces({
+// A chunky, confident serif for headings and her name. It comes in one
+// weight only, so headings never ask for a bolder one (see globals.css).
+const serif = Gloock({
   variable: "--font-serif",
   subsets: ["latin"],
-  axes: ["WONK", "SOFT", "opsz"],
+  weight: "400",
   display: "swap",
 });
 

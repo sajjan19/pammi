@@ -5,63 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Font Options</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Karla:wght@400;600&family=Fraunces:opsz,wght@9..144,500&family=DM+Sans:wght@400;600&family=Playfair+Display:wght@500&family=Lato:wght@400;700&family=Marcellus&family=Nunito+Sans:wght@400;700&family=Libre+Caslon+Display&family=Work+Sans:wght@400;600&family=Noto+Serif+Gurmukhi:wght@500&family=Noto+Sans+Gurmukhi:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Abril+Fatface&family=Yeseva+One&family=DM+Serif+Display&family=Young+Serif&family=Gloock&family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Rozha+One&family=Instrument+Serif&display=swap" rel="stylesheet">
 <style>
-  :root { --wine:#c51a68; --gold:#d9a01a; --gold-bright:#f5c842; --cream:#fbe9ee; --ivory:#fdf8f0; --char:#24121a; --slate:#5e4a52; --border:#ead9c8; }
+  :root { --wine:#c51a68; --gold-bright:#f5c842; --cream:#fbe9ee; --ivory:#fdf8f0; --char:#24121a; --slate:#5e4a52; --gold:#d9a01a; }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--ivory); color:var(--char); font-family: "DM Sans", sans-serif; padding:32px 16px 64px; }
-  .intro { max-width:1100px; margin:0 auto 28px; }
-  .intro h1 { font-family:"Cormorant Garamond", serif; font-weight:500; font-size:2.2rem; margin:0 0 6px; }
+  body { margin:0; background:var(--ivory); color:var(--char); font-family:"DM Sans",sans-serif; padding:28px 16px 64px; }
+  .intro { max-width:1180px; margin:0 auto 24px; }
+  .intro h1 { font: 600 1.6rem "DM Sans", sans-serif; margin:0 0 4px; }
   .intro p { margin:0; color:var(--slate); }
-  .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); max-width:1100px; margin:0 auto; }
-  .card { background:var(--cream); border:2px dashed var(--gold); border-radius:16px; padding:28px 24px; }
-  .tag { font: 600 0.7rem/1 "DM Sans", sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--wine); margin:0 0 18px; }
-  .brand { display:flex; align-items:center; gap:10px; margin-bottom:22px; }
-  .logo { width:40px; height:40px; border-radius:50%; background:var(--wine); color:#fdf8f0; display:grid; place-items:center; font-size:15px; font-weight:600; }
-  .brandName { font-size:1.5rem; line-height:1; }
-  .brandTag { font-size:.6rem; letter-spacing:.18em; text-transform:uppercase; color:var(--wine); margin-top:4px; }
-  h2 { font-weight:500; font-size:2.3rem; line-height:1.1; margin:0 0 14px; }
-  p.body { font-size:1rem; line-height:1.7; color:var(--slate); margin:0 0 18px; }
-  .pa { margin:0 0 20px; font-size:1.2rem; color:var(--char); }
-  .btns { display:flex; gap:10px; }
-  .btn { flex:1; text-align:center; padding:12px 8px; border-radius:6px; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; }
-  .b1 { background:var(--wine); color:#fff; } .b2 { background:var(--gold-bright); color:var(--char); }
-  .note { font-size:.85rem; color:var(--slate); margin:18px 0 0; }
-  /* pairings */
-  .now h2,.now .brandName{font-family:"Cormorant Garamond",serif} .now p.body,.now .btn,.now .brandTag{font-family:Karla,sans-serif}
-  .a h2,.a .brandName{font-family:Fraunces,serif} .a p.body,.a .btn,.a .brandTag{font-family:"DM Sans",sans-serif}
-  .b h2,.b .brandName{font-family:"Playfair Display",serif} .b p.body,.b .btn,.b .brandTag{font-family:Lato,sans-serif}
-  .c h2,.c .brandName{font-family:Marcellus,serif} .c p.body,.c .btn,.c .brandTag{font-family:"Nunito Sans",sans-serif}
-  .d h2,.d .brandName{font-family:"Libre Caslon Display",serif;font-weight:400} .d p.body,.d .btn,.d .brandTag{font-family:"Work Sans",sans-serif}
-  .pa { font-family:"Noto Serif Gurmukhi", serif; }
+  .grid { display:grid; gap:18px; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); max-width:1180px; margin:0 auto; }
+  .card { background:var(--cream); border:2px dashed var(--gold); border-radius:16px; padding:24px; }
+  .tag { font: 600 .72rem/1 "DM Sans"; letter-spacing:.16em; text-transform:uppercase; color:var(--wine); margin:0 0 16px; }
+  .brand { font-size:1.6rem; line-height:1; margin:0 0 18px; }
+  h2 { font-weight:400; font-size:2.6rem; line-height:1.05; margin:0 0 14px; }
+  .item { font-size:1.35rem; margin:0 0 14px; }
+  p.body { font-size:1rem; line-height:1.6; color:var(--slate); margin:0 0 14px; }
+  .note { font-size:.85rem; color:var(--slate); margin:0; }
+  .abril .d{font-family:"Abril Fatface"} .yeseva .d{font-family:"Yeseva One"} .dmserif .d{font-family:"DM Serif Display"}
+  .young .d{font-family:"Young Serif"} .gloock .d{font-family:Gloock} .brico .d{font-family:"Bricolage Grotesque";font-weight:700;letter-spacing:-.02em}
+  .rozha .d{font-family:"Rozha One"} .instrument .d{font-family:"Instrument Serif"}
 </style>
 </head>
 <body>
 <div class="intro">
-  <h1>Font options</h1>
-  <p>Same text, colours and buttons in each. Only the fonts change. Pick a letter.</p>
+  <h1>Bolder heading fonts</h1>
+  <p>Fonts that stand out. Each shows the headline, her name and an item with "&amp;". Body text stays the same.</p>
 </div>
-
 <div class="grid">
-  <script>
-    const cards = [
-      ["now","Now · Cormorant + Karla","Elegant and light. Thin at small sizes on phones."],
-      ["a","A · Fraunces + DM Sans","Warm and a little playful. Clear on phones. My pick."],
-      ["b","B · Playfair Display + Lato","Classic and bold, like a fashion magazine."],
-      ["c","C · Marcellus + Nunito Sans","Soft and friendly, with carved, traditional capitals."],
-      ["d","D · Libre Caslon + Work Sans","Refined boutique feel, crisp and modern body text."],
-    ];
-    for (const [cls, name, note] of cards) document.write(`
-      <div class="card ${cls}">
-        <p class="tag">${name}</p>
-        <div class="brand"><div class="logo">PB</div><div><div class="brandName">Pammi Bhenji</div><div class="brandTag">Tailoring &amp; Alterations</div></div></div>
-        <h2>Every kind of suit, made to fit you</h2>
-        <p class="body">She makes all kinds of suits, mostly Indian suits for women, men and kids. Alterations on any clothes too.</p>
-        <p class="pa">ਪਰਮਜੀਤ ਕੌਰ ਸੱਜਣ</p>
-        <div class="btns"><div class="btn b1">Start an order</div><div class="btn b2">See her work</div></div>
-        <p class="note">${note}</p>
-      </div>`);
-  </script>
+<script>
+const opts=[
+ ["abril","1 · Abril Fatface","Very bold, fashion-poster style. The most eye-catching."],
+ ["yeseva","2 · Yeseva One","Bold and feminine with soft curves. Feels boutique."],
+ ["rozha","3 · Rozha One","Heavy, high-contrast, inspired by Indian lettering. Stands out a lot."],
+ ["dmserif","4 · DM Serif Display","Bold and modern, clean letters, simple &amp;."],
+ ["gloock","5 · Gloock","Chunky, confident and modern."],
+ ["young","6 · Young Serif","Friendly and solid, slightly retro."],
+ ["brico","7 · Bricolage Grotesque","Bold modern sans with character. Very different from a serif."],
+ ["instrument","8 · Instrument Serif","Tall, elegant and editorial. Stands out by being slim and big."],
+];
+for (const [c,n,note] of opts) document.write(`<div class="card ${c}"><p class="tag">${n}</p>
+ <p class="brand d">Pammi Bhenji</p>
+ <h2 class="d">Every kind of suit, made to fit you</h2>
+ <p class="item d">Sharara &amp; Palazzo Suit</p>
+ <p class="body">She makes all kinds of suits, mostly Indian suits for women, men and kids.</p>
+ <p class="note">${note}</p></div>`);
+</script>
 </div>
 </body>
 </html>

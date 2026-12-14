@@ -113,9 +113,8 @@ body {
 }
 
 body {
-  /* Upright, regular Fraunces letters everywhere it's used (see the note in
-     app/layout.tsx). Inherited, and ignored by fonts without these axes. */
-  font-variation-settings: "WONK" 0, "SOFT" 0;
+  /* The heading font comes in one weight; never fake a bolder one. */
+  font-synthesis-weight: none;
   margin: 0;
   min-height: 100%;
   display: flex;
@@ -174,7 +173,7 @@ html:lang(pa) body {
   letter-spacing: normal !important;
 }
 
-/* Sized for Fraunces, which runs wider than most serifs. */
+/* Sized for Gloock. */
 h1 {
   font-size: clamp(2.125rem, 4.6vw, 3.375rem);
 }
