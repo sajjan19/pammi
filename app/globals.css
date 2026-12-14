@@ -556,7 +556,7 @@ img {
 }
 
 /* ── Scroll animation ──
-   Each block in a section rises and fades in as it scrolls into view. Uses
+   Each block in a section rises gently as it scrolls into view. Uses
    the browser's own scroll-linked animation, so there's no script; browsers
    without it simply show everything as normal. */
 @supports (animation-timeline: view()) {
@@ -569,9 +569,10 @@ img {
   }
 }
 
+/* Movement only, no fade: tied to scrolling, a fade would leave anything
+   half in view looking washed out. */
 @keyframes rise-in {
   from {
-    opacity: 0;
-    transform: translateY(28px);
+    transform: translateY(24px);
   }
 }
