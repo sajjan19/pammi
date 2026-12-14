@@ -536,22 +536,10 @@ export const gallery: GalleryItem[] = [
     garment: "kids-suits",
   },
   {
-    src: "/gallery/placeholder-1.svg",
-    alt: "Illustration of an embroidered salwar kameez",
-    caption: "Salwar kameez",
-    garment: "salwar-kameez",
-  },
-  {
     src: "/gallery/placeholder-2.svg",
     alt: "Illustration of a Patiala suit",
     caption: "Patiala suit",
     garment: "patiala-suit",
-  },
-  {
-    src: "/gallery/placeholder-3.svg",
-    alt: "Illustration of a floor-length Anarkali",
-    caption: "Anarkali",
-    garment: "anarkali",
   },
   {
     src: "/gallery/placeholder-4.svg",
@@ -570,18 +558,6 @@ export const gallery: GalleryItem[] = [
     alt: "Illustration of a palazzo suit",
     caption: "Palazzo suit",
     garment: "sharara-palazzo",
-  },
-  {
-    src: "/gallery/placeholder-10.svg",
-    alt: "Illustration of a men's kurta pyjama",
-    caption: "Men's kurta pyjama",
-    garment: "kurta-pyjama",
-  },
-  {
-    src: "/gallery/placeholder-11.svg",
-    alt: "Illustration of Punjabi suits for a girl and a boy",
-    caption: "Kids' suits",
-    garment: "kids-suits",
   },
   {
     src: "/gallery/placeholder-7.svg",
