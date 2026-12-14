@@ -258,7 +258,7 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     alt: "ਸ਼ਰਾਰਾ ਸੂਟ ਦਾ ਚਿੱਤਰ",
     caption: "ਸ਼ਰਾਰਾ ਸੂਟ",
   },
-  "/gallery/placeholder-5.svg": {
+  "/gallery/kurti.jpg": {
     alt: "ਏ-ਲਾਈਨ ਕੁੜਤੀ ਦਾ ਚਿੱਤਰ",
     caption: "ਕੁੜਤੀ",
   },
