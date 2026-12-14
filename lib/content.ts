@@ -284,6 +284,18 @@ export const garments: Garment[] = [
     measurementGroups: [],
   },
   {
+    slug: "parnas",
+    name: "Parnas",
+    kind: "headwear",
+    forWho: ["everyone"],
+    image: "/gallery/parnas.jpg",
+    price: 10,
+    turnaroundDays: 7,
+    summary: "Checked cotton parnas, cut and hemmed from cloth you bring.",
+    // Like turbans: she works from your cloth, so there's nothing to measure.
+    measurementGroups: [],
+  },
+  {
     slug: "repairs",
     name: "Alterations & Repairs",
     kind: "repair",
@@ -571,6 +583,12 @@ export const gallery: GalleryItem[] = [
     alt: "A tied maroon turban on a sewing table beside folded turban cloth in many colours",
     caption: "Turbans",
     garment: "turbans-patkas",
+  },
+  {
+    src: "/gallery/parnas.jpg",
+    alt: "Folded checked cotton parnas in blue, red, green and yellow on a sewing table",
+    caption: "Parnas",
+    garment: "parnas",
   },
   {
     src: "/gallery/alterations.jpg",

@@ -97,6 +97,10 @@ export const garmentsPa: Record<
     otherNames: "ਦਸਤਾਰ",
     summary: "ਮਰਦਾਂ ਦੀਆਂ ਪੱਗਾਂ ਅਤੇ ਬੱਚਿਆਂ ਦੇ ਪਟਕੇ, ਤੁਹਾਡੇ ਕੱਪੜੇ ਤੋਂ।",
   },
+  parnas: {
+    name: "ਪਰਨੇ",
+    summary: "ਖ਼ਾਨਿਆਂ ਵਾਲੇ ਸੂਤੀ ਪਰਨੇ, ਤੁਹਾਡੇ ਕੱਪੜੇ ਤੋਂ ਕੱਟ ਕੇ ਤੁਰਪਾਈ ਕੀਤੇ।",
+  },
   repairs: {
     name: "ਆਲਟਰੇਸ਼ਨ ਅਤੇ ਮੁਰੰਮਤ",
     summary: "ਕਿਸੇ ਵੀ ਕੱਪੜੇ ਨੂੰ ਤੰਗ, ਖੁੱਲ੍ਹਾ, ਛੋਟਾ ਜਾਂ ਠੀਕ ਕਰਵਾਓ।",
@@ -218,6 +222,10 @@ export const policiesPa = [
 
 /** Keyed by image path — see `gallery` in lib/content.ts. */
 export const galleryPa: Record<string, { alt: string; caption: string }> = {
+  "/gallery/parnas.jpg": {
+    alt: "ਸਿਲਾਈ ਮੇਜ਼ ਉੱਤੇ ਨੀਲੇ, ਲਾਲ, ਹਰੇ ਅਤੇ ਪੀਲੇ ਖ਼ਾਨਿਆਂ ਵਾਲੇ ਤਹਿ ਕੀਤੇ ਸੂਤੀ ਪਰਨੇ",
+    caption: "ਪਰਨੇ",
+  },
   "/gallery/alterations.jpg": {
     alt: "ਸਿਲਾਈ ਮੇਜ਼ ਉੱਤੇ ਬਦਲਾਅ ਲਈ ਪਿੰਨ ਲੱਗਿਆ ਲਾਲ ਸੂਟ, ਨਾਲ ਸਿਲਾਈ ਮਸ਼ੀਨ, ਫੀਤਾ ਅਤੇ ਕੈਂਚੀ",
     caption: "ਬਦਲਾਅ ਅਤੇ ਮੁਰੰਮਤ",

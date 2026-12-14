@@ -5,15 +5,38 @@
   color: var(--slate);
 }
 
-/* A grid of cards: three across on a wide screen, two by two on a
-   tablet or phone. Picture on top, then the words, then the price. */
+/* A grid of cards: five across on a wide screen, two across on a tablet
+   or phone, so the ten items always fill whole rows. Picture on top, then
+   the words, then the price. */
 .list {
   display: grid;
-  gap: var(--sp-5);
-  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-4);
+  grid-template-columns: repeat(5, 1fr);
 }
 
-@media (max-width: 900px) {
+@media (min-width: 1025px) {
+  .body {
+    padding: var(--sp-4) var(--sp-4) 0;
+  }
+
+  .name {
+    font-size: 1.1875rem;
+  }
+
+  .summary {
+    font-size: 0.875rem;
+  }
+
+  .aside {
+    margin: var(--sp-3) var(--sp-4) var(--sp-4);
+  }
+
+  .price {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 1024px) {
   .list {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--sp-3);

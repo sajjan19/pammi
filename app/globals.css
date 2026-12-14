@@ -113,6 +113,9 @@ body {
 }
 
 body {
+  /* Upright, regular Fraunces letters everywhere it's used (see the note in
+     app/layout.tsx). Inherited, and ignored by fonts without these axes. */
+  font-variation-settings: "WONK" 0, "SOFT" 0;
   margin: 0;
   min-height: 100%;
   display: flex;

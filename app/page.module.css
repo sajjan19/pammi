@@ -188,15 +188,30 @@
 
 /* ── Garment cards ────────────────────────── */
 
-/* All nine things she makes: three by three on a wide screen, two across
-   on a tablet or phone. */
+/* All ten things she makes: five by two on a wide screen, two across on a
+   tablet or phone, so no card is ever left alone on a row. */
 .garmentGrid {
   display: grid;
-  gap: var(--sp-5);
-  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-4);
+  grid-template-columns: repeat(5, 1fr);
 }
 
-@media (max-width: 900px) {
+@media (min-width: 1025px) {
+  .garmentGrid .garmentCard {
+    padding: var(--sp-4);
+  }
+
+  .garmentGrid .garmentArt {
+    margin: calc(var(--sp-4) * -1) calc(var(--sp-4) * -1) var(--sp-3);
+  }
+
+  .garmentGrid .garmentName {
+    font-size: 1.1875rem;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 1024px) {
   .garmentGrid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--sp-3);
