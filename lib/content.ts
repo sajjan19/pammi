@@ -224,7 +224,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "sharara-palazzo",
-    name: "Sharara and Palazzo Suit",
+    name: "Sharara & Palazzo Suit",
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/sharara-suit.jpg",
@@ -271,11 +271,11 @@ export const garments: Garment[] = [
   },
   {
     slug: "turbans-patkas",
-    name: "Turbans and Patkas",
+    name: "Turbans & Patkas",
     otherNames: "pagg, dastaar",
     kind: "headwear",
     forWho: ["men", "kids"],
-    image: "/gallery/placeholder-8.svg",
+    image: "/gallery/turban.jpg",
     price: 10,
     turnaroundDays: 7,
     summary: "Men's turbans and children's patkas, from cloth you bring.",
@@ -285,7 +285,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "repairs",
-    name: "Alterations and Repairs",
+    name: "Alterations & Repairs",
     kind: "repair",
     forWho: ["everyone"],
     image: "/gallery/alterations.jpg",
@@ -567,8 +567,8 @@ export const gallery: GalleryItem[] = [
     garment: "turbans-patkas",
   },
   {
-    src: "/gallery/placeholder-8.svg",
-    alt: "Illustration of a tied turban with a length of cloth",
+    src: "/gallery/turban.jpg",
+    alt: "A tied maroon turban on a sewing table beside folded turban cloth in many colours",
     caption: "Turbans",
     garment: "turbans-patkas",
   },

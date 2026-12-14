@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import {
-  Lato,
+  DM_Sans,
+  Fraunces,
   Noto_Sans_Gurmukhi,
   Noto_Serif_Gurmukhi,
-  Playfair_Display,
 } from "next/font/google";
 import "./globals.css";
 import { getDictionary } from "@/lib/dictionary";
@@ -13,20 +13,17 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { StickyOrder } from "@/components/sticky-order";
 
-// A classic high-contrast serif for headings and her name, like a fashion
-// magazine's.
-const serif = Playfair_Display({
+// A warm, soft serif for headings and her name.
+const serif = Fraunces({
   variable: "--font-serif",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
   display: "swap",
 });
 
-// A plain, friendly sans for everything else.
-const sans = Lato({
+// A clean, friendly sans for everything else.
+const sans = DM_Sans({
   variable: "--font-sans",
   subsets: ["latin"],
-  weight: ["400", "700"],
   display: "swap",
 });
 

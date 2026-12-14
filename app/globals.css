@@ -171,7 +171,7 @@ html:lang(pa) body {
   letter-spacing: normal !important;
 }
 
-/* Sized for Playfair Display, which runs wider than most serifs. */
+/* Sized for Fraunces, which runs wider than most serifs. */
 h1 {
   font-size: clamp(2.125rem, 4.6vw, 3.375rem);
 }

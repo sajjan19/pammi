@@ -278,7 +278,7 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     alt: "ਜੂੜੇ ਉੱਤੇ ਬੰਨ੍ਹੇ ਬੱਚੇ ਦੇ ਪਟਕੇ ਦਾ ਚਿੱਤਰ",
     caption: "ਬੱਚਿਆਂ ਦੇ ਪਟਕੇ",
   },
-  "/gallery/placeholder-8.svg": {
+  "/gallery/turban.jpg": {
     alt: "ਬੰਨ੍ਹੀ ਹੋਈ ਪੱਗ ਅਤੇ ਕੱਪੜੇ ਦਾ ਚਿੱਤਰ",
     caption: "ਪੱਗਾਂ",
   },
