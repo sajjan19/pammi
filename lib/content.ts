@@ -224,7 +224,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "sharara-palazzo",
-    name: "Sharara & Palazzo Suit",
+    name: "Sharara and Palazzo Suit",
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/sharara-suit.jpg",
@@ -271,7 +271,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "turbans-patkas",
-    name: "Turbans & Patkas",
+    name: "Turbans and Patkas",
     otherNames: "pagg, dastaar",
     kind: "headwear",
     forWho: ["men", "kids"],
@@ -285,7 +285,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "repairs",
-    name: "Alterations & Repairs",
+    name: "Alterations and Repairs",
     kind: "repair",
     forWho: ["everyone"],
     image: "/gallery/alterations.jpg",
