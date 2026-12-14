@@ -28,7 +28,7 @@ export default async function AboutPage() {
       <PageHeader title={t.about.title} lede={t.about.lede(business.tailor)} />
 
       <section className="section">
-        <div className="container-narrow">
+        <div className="container">
           {/* With her photo, she sits beside her story. */}
           {about.photo ? (
             <div className={styles.intro}>
