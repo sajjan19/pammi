@@ -518,6 +518,12 @@ export const gallery: GalleryItem[] = [
     garment: "salwar-kameez",
   },
   {
+    src: "/gallery/patiala-suit.jpg",
+    alt: "A blue Patiala suit with gold embroidery, a pleated Patiala salwar and a sheer dupatta, on a dress form in a sewing room",
+    caption: "Patiala suit",
+    garment: "patiala-suit",
+  },
+  {
     src: "/gallery/anarkali.jpg",
     alt: "A floor-length plum and green Anarkali with gold embroidery and a sheer dupatta, on a dress form in a sewing room",
     caption: "Anarkali",
@@ -534,12 +540,6 @@ export const gallery: GalleryItem[] = [
     alt: "A child's Punjabi suit with gold embroidery and a sheer dupatta, on a small dress form in a sewing room",
     caption: "Kids' suit",
     garment: "kids-suits",
-  },
-  {
-    src: "/gallery/placeholder-2.svg",
-    alt: "Illustration of a Patiala suit",
-    caption: "Patiala suit",
-    garment: "patiala-suit",
   },
   {
     src: "/gallery/placeholder-4.svg",
@@ -607,7 +607,7 @@ export const examples = [
   },
   {
     id: "suit",
-    image: "/gallery/placeholder-1.svg",
+    image: "/gallery/green-salwar-kameez.jpg",
     title: "A suit from a photo",
     asked: "A Punjabi suit like one in a photo.",
     steps: [
