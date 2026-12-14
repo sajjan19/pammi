@@ -226,6 +226,10 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਲੰਮਾ ਅਨਾਰਕਲੀ ਸੂਟ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਪੁਤਲੇ ਉੱਤੇ",
     caption: "ਅਨਾਰਕਲੀ",
   },
+  "/gallery/mens-kurta-pyjama.jpg": {
+    alt: "ਪੁਤਲੇ ਉੱਤੇ ਬੰਦ ਗਲੇ ਵਾਲਾ ਮਰਦਾਂ ਦਾ ਕੁੜਤਾ, ਨਾਲ ਹੈਂਗਰ ਉੱਤੇ ਪਜਾਮਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ",
+    caption: "ਮਰਦਾਂ ਦਾ ਕੁੜਤਾ ਪਜਾਮਾ",
+  },
   "/gallery/placeholder-1.svg": {
     alt: "ਕਢਾਈ ਵਾਲੇ ਸਲਵਾਰ ਕਮੀਜ਼ ਦਾ ਚਿੱਤਰ",
     caption: "ਸਲਵਾਰ ਕਮੀਜ਼",

@@ -524,6 +524,12 @@ export const gallery: GalleryItem[] = [
     garment: "anarkali",
   },
   {
+    src: "/gallery/mens-kurta-pyjama.jpg",
+    alt: "A men's kurta with a band collar on a dress form, its pyjama on a hanger beside it, in a sewing room",
+    caption: "Men's kurta pyjama",
+    garment: "kurta-pyjama",
+  },
+  {
     src: "/gallery/placeholder-1.svg",
     alt: "Illustration of an embroidered salwar kameez",
     caption: "Salwar kameez",
