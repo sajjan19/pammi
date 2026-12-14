@@ -218,6 +218,10 @@ export const policiesPa = [
 
 /** Keyed by image path — see `gallery` in lib/content.ts. */
 export const galleryPa: Record<string, { alt: string; caption: string }> = {
+  "/gallery/green-patiala-suit.jpg": {
+    alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਹਰਾ ਪਟਿਆਲਾ ਸੂਟ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਪੁਤਲੇ ਉੱਤੇ",
+    caption: "ਹਰਾ ਪਟਿਆਲਾ ਸੂਟ",
+  },
   "/gallery/placeholder-1.svg": {
     alt: "ਕਢਾਈ ਵਾਲੇ ਸਲਵਾਰ ਕਮੀਜ਼ ਦਾ ਚਿੱਤਰ",
     caption: "ਸਲਵਾਰ ਕਮੀਜ਼",

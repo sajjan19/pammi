@@ -512,6 +512,12 @@ export const galleryIsIllustrated = true;
 
 export const gallery: GalleryItem[] = [
   {
+    src: "/gallery/green-patiala-suit.jpg",
+    alt: "A green Patiala suit with gold embroidery and a matching dupatta, on a dress form in a sewing room",
+    caption: "Green Patiala suit",
+    garment: "patiala-suit",
+  },
+  {
     src: "/gallery/placeholder-1.svg",
     alt: "Illustration of an embroidered salwar kameez",
     caption: "Salwar kameez",
