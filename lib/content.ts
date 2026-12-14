@@ -69,8 +69,8 @@ export const business = {
 export const about = {
   /** A couple of short paragraphs about her. */
   story: [
-    "Parmjit was born and raised in Nawanshahr, Punjab. She learned to sew from her mother and her four older sisters.",
-    "She moved to Canada when she was 18.",
+    "Pammi grew up in Nawanshahr, Punjab, in a house full of sewing. Her mother and her four older sisters were always stitching something, and she couldn't wait to join in.",
+    "At 18 she moved to Canada and brought it all with her. Today she sews every suit herself, one at a time, with her thread kept in an old cookie tin.",
   ],
   /**
    * Small things about her, each with a little drawing. `id` picks the
