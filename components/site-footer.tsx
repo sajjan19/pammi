@@ -49,6 +49,12 @@ export function SiteFooter({ lang }: { lang: Lang }) {
                 <Link href="/order">{t.footer.startOrder}</Link>
               </li>
               <li>
+                <Link href="/about">{t.nav.about}</Link>
+              </li>
+              <li>
+                <Link href="/contact">{t.nav.contact}</Link>
+              </li>
+              <li>
                 <Link href="/status">{t.footer.checkOrder}</Link>
               </li>
               {!isPlaceholder(business.email) && (

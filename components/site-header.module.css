@@ -175,12 +175,10 @@
 
 /* ── Phones and tablets: a full-screen menu ── */
 
-/* Measured, not guessed: in English the menu row needs about 560px and the
-   language switch about 100px, beside the name. Below roughly 1000px wide
-   that no longer fits comfortably, so from 1024px down the row folds into
-   the menu button. Punjabi labels are shorter, so the English figure is the
-   one that decides it. */
-@media (max-width: 1024px) {
+/* Measured, not guessed: the menu row (four links and the order button)
+   needs about 510px beside the 230px name. Below about 900px wide that no
+   longer fits comfortably, so the row folds into the menu button. */
+@media (max-width: 900px) {
   .toggle {
     display: inline-flex;
   }

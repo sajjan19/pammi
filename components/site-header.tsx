@@ -16,12 +16,12 @@ export function SiteHeader({ lang }: { lang: Lang }) {
   const t = getDictionary(lang);
   const { business } = getContent(lang);
 
+  // The main flow only: what she makes, her work, how measuring works and
+  // your order. About and Contact live in the footer.
   const links = [
     { href: "/services", label: t.nav.services },
     { href: "/gallery", label: t.nav.gallery },
     { href: "/measuring", label: t.nav.measuring },
-    { href: "/about", label: t.nav.about },
-    { href: "/contact", label: t.nav.contact },
     { href: "/status", label: t.nav.myOrder },
   ];
 

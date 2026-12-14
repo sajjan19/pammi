@@ -13,14 +13,19 @@
   align-items: center;
 }
 
+/* Headline, then lede, then buttons: each gap a step larger than the
+   last line-height, so the three read as one block. */
 .heroTitle {
   margin: 0;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
 }
 
 .heroLede {
-  margin: var(--sp-5) 0 0;
-  font-size: 1.1875rem;
-  line-height: 1.7;
+  margin: var(--sp-4) 0 0;
+  max-width: 44ch;
+  font-size: 1.125rem;
+  line-height: 1.6;
   color: var(--slate);
   max-width: 44ch;
 }
@@ -30,7 +35,7 @@
 .heroActions {
   display: flex;
   gap: var(--sp-3);
-  margin-top: var(--sp-7);
+  margin-top: var(--sp-6);
 }
 
 .heroActions :global(.btn) {

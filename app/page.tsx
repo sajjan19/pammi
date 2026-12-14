@@ -30,8 +30,7 @@ export default async function Home() {
         <div className={`container ${styles.heroGrid}`}>
           <div>
             <h1 className={styles.heroTitle}>
-              {t.home.heroLine1}
-              <br />
+              {t.home.heroLine1} <br />
               {t.home.heroLine2}
             </h1>
             <p className={styles.heroLede}>{business.intro}</p>
@@ -77,7 +76,6 @@ export default async function Home() {
         </div>
       </section>
 
-
       <section className="section">
         <div className="container">
           <h2 className={styles.sectionTitle}>{t.home.makesTitle}</h2>
@@ -108,12 +106,9 @@ export default async function Home() {
         </div>
       </section>
 
-
       <section className="section section-tinted">
         <div className="container">
-          <h2 className={styles.sectionTitle}>
-            {t.common.howItWorks}
-          </h2>
+          <h2 className={styles.sectionTitle}>{t.common.howItWorks}</h2>
 
           <ol className={styles.steps}>
             {steps.map((step, i) => (
@@ -122,7 +117,11 @@ export default async function Home() {
                 className={styles.step}
                 style={{ "--i": i } as React.CSSProperties}
               >
-                <span className={styles.stepIcon} aria-hidden="true" data-step-icon>
+                <span
+                  className={styles.stepIcon}
+                  aria-hidden="true"
+                  data-step-icon
+                >
                   <Icon name={step.icon} size={30} />
                   <span className={styles.stepNumber}>{i + 1}</span>
                 </span>
@@ -134,7 +133,6 @@ export default async function Home() {
           </ol>
         </div>
       </section>
-
 
       <section className="section">
         <div className="container">
