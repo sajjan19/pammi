@@ -175,10 +175,10 @@
 
 /* ── Phones and tablets: a full-screen menu ── */
 
-/* Measured, not guessed: the menu row (four links and the order button)
-   needs about 510px beside the 230px name. Below about 900px wide that no
+/* Measured, not guessed: the menu row (six links and the order button)
+   needs about 600px beside the 230px name. Below about 960px wide that no
    longer fits comfortably, so the row folds into the menu button. */
-@media (max-width: 900px) {
+@media (max-width: 960px) {
   .toggle {
     display: inline-flex;
   }
