@@ -530,6 +530,12 @@ export const gallery: GalleryItem[] = [
     garment: "kurta-pyjama",
   },
   {
+    src: "/gallery/kids-punjabi-suit.jpg",
+    alt: "A child's Punjabi suit with gold embroidery and a sheer dupatta, on a small dress form in a sewing room",
+    caption: "Kids' suit",
+    garment: "kids-suits",
+  },
+  {
     src: "/gallery/placeholder-1.svg",
     alt: "Illustration of an embroidered salwar kameez",
     caption: "Salwar kameez",

@@ -230,6 +230,10 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     alt: "ਪੁਤਲੇ ਉੱਤੇ ਬੰਦ ਗਲੇ ਵਾਲਾ ਮਰਦਾਂ ਦਾ ਕੁੜਤਾ, ਨਾਲ ਹੈਂਗਰ ਉੱਤੇ ਪਜਾਮਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ",
     caption: "ਮਰਦਾਂ ਦਾ ਕੁੜਤਾ ਪਜਾਮਾ",
   },
+  "/gallery/kids-punjabi-suit.jpg": {
+    alt: "ਸੋਨੇ ਦੀ ਕਢਾਈ ਵਾਲਾ ਬੱਚਿਆਂ ਦਾ ਪੰਜਾਬੀ ਸੂਟ ਅਤੇ ਦੁਪੱਟਾ, ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਛੋਟੇ ਪੁਤਲੇ ਉੱਤੇ",
+    caption: "ਬੱਚਿਆਂ ਦਾ ਸੂਟ",
+  },
   "/gallery/placeholder-1.svg": {
     alt: "ਕਢਾਈ ਵਾਲੇ ਸਲਵਾਰ ਕਮੀਜ਼ ਦਾ ਚਿੱਤਰ",
     caption: "ਸਲਵਾਰ ਕਮੀਜ਼",
