@@ -151,9 +151,10 @@ export function instagramUrl(): string | null {
  * `price` is in whole dollars and is the *starting* price. Set it to `null`
  * to show "On request" instead of a number.
  *
- * TODO: these starting prices were proposed from what other tailors in
- * Surrey, Brampton, Calgary and Toronto list publicly (October 2026). She
- * still needs to confirm them.
+ * These starting prices are set just at or below what Surrey tailors list
+ * publicly (December 2026): Sohni Stitchery in Clayton charges $45 for a
+ * simple suit and $75 lined; Surrey classifieds run $30 to $40. Alterations
+ * follow Vancouver tailors: $15 to $30 a hem, about $30 to take in a waist.
  */
 export type Garment = {
   slug: string;
@@ -192,7 +193,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/green-salwar-kameez.jpg",
-    price: 50,
+    price: 45,
     turnaroundDays: 14,
     summary: "The everyday suit. Any neckline, any sleeve.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
@@ -204,7 +205,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/patiala-suit.jpg",
-    price: 60,
+    price: 50,
     turnaroundDays: 14,
     summary: "With a full, pleated Patiala salwar.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
@@ -215,7 +216,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/anarkali.jpg",
-    price: 80,
+    price: 70,
     turnaroundDays: 21,
     summary: "Fitted on top, flared from the waist.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
@@ -227,7 +228,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/sharara-suit.jpg",
-    price: 70,
+    price: 55,
     turnaroundDays: 18,
     summary: "Wide-legged bottoms with a short or long kameez.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
@@ -238,7 +239,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["women", "men"],
     image: "/gallery/kurti.jpg",
-    price: 35,
+    price: 30,
     turnaroundDays: 10,
     summary: "Just the top, in any style or length.",
     measurementGroups: ["upper", "sleeve", "kameez"],
@@ -250,7 +251,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["men"],
     image: "/gallery/mens-kurta-pyjama.jpg",
-    price: 55,
+    price: 45,
     turnaroundDays: 14,
     summary: "The men's Punjabi suit, made to fit.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
@@ -262,7 +263,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["kids"],
     image: "/gallery/kids-punjabi-suit.jpg",
-    price: 35,
+    price: 30,
     turnaroundDays: 10,
     summary: "For boys and girls, any age.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
