@@ -93,7 +93,10 @@ export default async function ContactPage() {
                   <div key={method.label} className={styles.method}>
                     <span className={styles.methodLabel}>
                       {method.icon && (
-                        <span className={styles.methodIcon}>
+                        <span
+                          className={styles.methodIcon}
+                          data-icon={method.icon}
+                        >
                           <Icon name={method.icon} size={20} />
                         </span>
                       )}

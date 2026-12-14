@@ -61,6 +61,28 @@
   color: var(--wine);
 }
 
+/* Each icon in its own colour: blue email, green phone, red pin, purple
+   speech bubbles. */
+.methodIcon[data-icon="mail"] {
+  background: #e3effd;
+  color: #2f7fd8;
+}
+
+.methodIcon[data-icon="phone"] {
+  background: #e2f5e9;
+  color: #2a9d57;
+}
+
+.methodIcon[data-icon="pin"] {
+  background: #fde6e4;
+  color: #d9443a;
+}
+
+.methodIcon[data-icon="languages"] {
+  background: #efe6fb;
+  color: #7b4fc9;
+}
+
 .methodValue {
   text-align: right;
   font-size: 1rem;
