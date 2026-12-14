@@ -274,7 +274,7 @@ export const galleryPa: Record<string, { alt: string; caption: string }> = {
     alt: "ਇੱਕ ਕੁੜੀ ਅਤੇ ਇੱਕ ਮੁੰਡੇ ਦੇ ਪੰਜਾਬੀ ਸੂਟਾਂ ਦਾ ਚਿੱਤਰ",
     caption: "ਬੱਚਿਆਂ ਦੇ ਸੂਟ",
   },
-  "/gallery/placeholder-7.svg": {
+  "/gallery/childrens-patka.jpg": {
     alt: "ਜੂੜੇ ਉੱਤੇ ਬੰਨ੍ਹੇ ਬੱਚੇ ਦੇ ਪਟਕੇ ਦਾ ਚਿੱਤਰ",
     caption: "ਬੱਚਿਆਂ ਦੇ ਪਟਕੇ",
   },

@@ -560,8 +560,8 @@ export const gallery: GalleryItem[] = [
     garment: "sharara-palazzo",
   },
   {
-    src: "/gallery/placeholder-7.svg",
-    alt: "Illustration of a child's patka tied over the joora",
+    src: "/gallery/childrens-patka.jpg",
+    alt: "A children\'s cotton patka with ties, laid flat on a sewing table beside folded patkas, scissors and a tape measure",
     caption: "Children's patkas",
     garment: "turbans-patkas",
   },
