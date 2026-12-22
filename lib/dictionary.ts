@@ -58,7 +58,7 @@ const en = {
     heroLine1: "Every kind of suit,",
     heroLine2: "made to fit you",
     seeWork: "See her work",
-    makesTitle: "What Pammi Bhenji can sew",
+    makesTitle: "What Pammi Bhenji can sew for you",
     turnaroundNote:
       "Days count from your fitting, once she has your fabric. Wedding and festival season can take longer.",
     bandTitle: "No tape measure needed",
@@ -313,7 +313,7 @@ const pa: Dictionary = {
     heroLine1: "ਤੁਹਾਡੇ ਮੇਚ ਦੇ",
     heroLine2: "ਪੰਜਾਬੀ ਸੂਟ",
     seeWork: "ਕੰਮ ਦੇਖੋ",
-    makesTitle: "ਪੰਮੀ ਭੈਣ ਜੀ ਕੀ ਸਿਊਂ ਸਕਦੇ ਹਨ",
+    makesTitle: "ਪੰਮੀ ਭੈਣ ਜੀ ਤੁਹਾਡੇ ਲਈ ਕੀ ਸਿਊਂ ਸਕਦੇ ਹਨ",
     turnaroundNote:
       "ਦਿਨ ਫਿਟਿੰਗ ਤੋਂ ਗਿਣੇ ਜਾਂਦੇ ਹਨ, ਜਦੋਂ ਕੱਪੜਾ ਉਨ੍ਹਾਂ ਕੋਲ ਹੋਵੇ। ਵਿਆਹਾਂ ਅਤੇ ਤਿਉਹਾਰਾਂ ਦੇ ਮੌਸਮ ਵਿੱਚ ਵੱਧ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।",
     bandTitle: "ਨਾਪ ਲੈਣ ਦੀ ਲੋੜ ਨਹੀਂ",
