@@ -27,24 +27,6 @@ export default async function GalleryPage() {
       />
 
       <section className="section">
-        {/* A strip of the photos that slides sideways as you scroll down,
-            like flipping through a rail of clothes. Decorative: the same
-            photos are in the grid below. */}
-        <div className={styles.reel} aria-hidden="true">
-          <div className={styles.reelTrack}>
-            {gallery
-              .filter((item) => item.src.endsWith(".jpg"))
-              .map((item) => (
-                <Illustration
-                  key={item.src}
-                  src={item.src}
-                  alt=""
-                  className={styles.reelPhoto}
-                />
-              ))}
-          </div>
-        </div>
-
         <div className="container">
           <div className={styles.grid}>
             {gallery.map((item) => (
