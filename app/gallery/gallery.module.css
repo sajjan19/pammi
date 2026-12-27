@@ -1,3 +1,54 @@
+/* ── The sliding rail of photos ── */
+
+.reel {
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 0 0 var(--sp-7);
+}
+
+.reel::-webkit-scrollbar {
+  display: none;
+}
+
+.reelTrack {
+  display: flex;
+  gap: var(--sp-4);
+  width: max-content;
+  padding: 0 var(--sp-5);
+}
+
+.reelPhoto {
+  display: block;
+  height: clamp(220px, 34vw, 340px);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+/* Where the browser supports scroll timelines, the rail slides by itself
+   as the page scrolls: from its first photo at the top of the page to its
+   last as it scrolls away. Elsewhere it stays a strip you can swipe. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reel {
+      overflow: hidden;
+    }
+
+    .reelTrack {
+      animation: reel-slide linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 85vh;
+    }
+  }
+}
+
+@keyframes reel-slide {
+  to {
+    transform: translateX(calc(-100% + 100vw));
+  }
+}
+
 /* The pictures: four across on a wide screen, two by two on a phone —
    the same grid as on the home page. */
 .grid {

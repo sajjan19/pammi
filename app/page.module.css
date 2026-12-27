@@ -483,3 +483,50 @@
   border-color: var(--wine);
   color: var(--wine);
 }
+
+/* ── Hero photos fan apart as you scroll past ──
+   Linked to the picture's own position on screen, so it moves only as
+   fast as you scroll. Browsers without scroll timelines show it still. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .collage {
+      view-timeline: --collage block;
+    }
+
+    .collage .frame {
+      animation: linear both;
+      animation-timeline: --collage;
+      animation-range: exit 0% exit 80%;
+    }
+
+    .collage .frame0 {
+      animation-name: fan-left;
+    }
+
+    .collage .frame1 {
+      animation-name: fan-right;
+    }
+
+    .collage .frame2 {
+      animation-name: fan-front;
+    }
+  }
+}
+
+@keyframes fan-left {
+  to {
+    transform: translate(-14%, -6%) rotate(-10deg);
+  }
+}
+
+@keyframes fan-right {
+  to {
+    transform: translate(14%, -2%) rotate(9deg);
+  }
+}
+
+@keyframes fan-front {
+  to {
+    transform: translateY(8%) rotate(-1deg) scale(1.06);
+  }
+}

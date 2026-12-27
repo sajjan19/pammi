@@ -17,6 +17,25 @@ export default async function AboutPage() {
   const t = getDictionary(lang);
   const { business, about } = getContent(lang);
 
+  const facts = (
+    <>
+      <h2 className={styles.factsTitle}>{t.about.factsTitle}</h2>
+      <div className={styles.facts}>
+        {about.facts.map((fact) => (
+          <div key={fact.id} className={styles.fact}>
+            <span className={styles.icon} aria-hidden="true">
+              <Icon name={fact.id} size={24} />
+            </span>
+            <div>
+              <h3 className={styles.factTitle}>{fact.title}</h3>
+              <p className={styles.factBody}>{fact.body}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+
   const story = about.story.map((paragraph) => (
     <p key={paragraph} className={styles.storyText}>
       {paragraph}
@@ -29,7 +48,9 @@ export default async function AboutPage() {
 
       <section className="section">
         <div className="container">
-          {/* With her photo, she sits beside her story. */}
+          {/* With her photo, she sits beside her story and the facts about
+              her; on a wide screen her photo stays in place while they
+              scroll past. */}
           {about.photo ? (
             <div className={styles.intro}>
               <figure className={styles.photo}>
@@ -42,26 +63,17 @@ export default async function AboutPage() {
                   priority
                 />
               </figure>
-              <div className={styles.story}>{story}</div>
+              <div className={styles.story}>
+                {story}
+                {facts}
+              </div>
             </div>
           ) : (
-            <div className={styles.story}>{story}</div>
+            <div className={styles.story}>
+              {story}
+              {facts}
+            </div>
           )}
-
-          <h2 className={styles.factsTitle}>{t.about.factsTitle}</h2>
-          <div className={styles.facts}>
-            {about.facts.map((fact) => (
-              <div key={fact.id} className={styles.fact}>
-                <span className={styles.icon} aria-hidden="true">
-                  <Icon name={fact.id} size={24} />
-                </span>
-                <div>
-                  <h3 className={styles.factTitle}>{fact.title}</h3>
-                  <p className={styles.factBody}>{fact.body}</p>
-                </div>
-              </div>
-            ))}
-          </div>
 
           <p className={styles.cta}>
             <Link href="/order" className="btn">

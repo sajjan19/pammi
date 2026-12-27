@@ -70,7 +70,15 @@
   display: grid;
   grid-template-columns: minmax(0, 440px) 1fr;
   gap: var(--sp-9, 6rem);
-  align-items: center;
+  align-items: start;
+}
+
+/* Her photo stays in view while her story and the facts scroll beside it. */
+@media (min-width: 761px) {
+  .intro .photo {
+    position: sticky;
+    top: 112px;
+  }
 }
 
 @media (max-width: 760px) {

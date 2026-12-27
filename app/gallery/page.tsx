@@ -27,8 +27,25 @@ export default async function GalleryPage() {
       />
 
       <section className="section">
-        <div className="container">
+        {/* A strip of the photos that slides sideways as you scroll down,
+            like flipping through a rail of clothes. Decorative: the same
+            photos are in the grid below. */}
+        <div className={styles.reel} aria-hidden="true">
+          <div className={styles.reelTrack}>
+            {gallery
+              .filter((item) => item.src.endsWith(".jpg"))
+              .map((item) => (
+                <Illustration
+                  key={item.src}
+                  src={item.src}
+                  alt=""
+                  className={styles.reelPhoto}
+                />
+              ))}
+          </div>
+        </div>
 
+        <div className="container">
           <div className={styles.grid}>
             {gallery.map((item) => (
               <GalleryTile key={item.src} item={item} />
@@ -41,7 +58,11 @@ export default async function GalleryPage() {
           <div className={styles.examples}>
             {examples.map((ex) => (
               <article key={ex.id} className={styles.example}>
-                <Illustration src={ex.image} alt="" className={styles.exampleArt} />
+                <Illustration
+                  src={ex.image}
+                  alt=""
+                  className={styles.exampleArt}
+                />
                 <div className={styles.exampleBody}>
                   <h3 className={styles.exampleName}>{ex.title}</h3>
 
