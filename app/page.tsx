@@ -6,6 +6,7 @@ import { getContent } from "@/lib/localize";
 import { StepsNeedle } from "@/components/steps-needle";
 import { Icon } from "@/components/icon";
 import { Illustration } from "@/components/illustration";
+import { SuitOpening } from "@/components/suit-opening";
 import styles from "./page.module.css";
 
 export default async function Home() {
@@ -13,65 +14,16 @@ export default async function Home() {
   const t = getDictionary(lang);
   const { business, garments, steps } = getContent(lang);
 
-  // The three pictures at the top, in frame order: left, right, then the
-  // one in front in the middle.
-  const pictured = [
-    "/gallery/green-salwar-kameez.jpg",
-    "/gallery/mens-kurta-pyjama.jpg",
-    "/gallery/hero-kurta-model.jpg",
-  ];
+  const punjabiSuit =
+    garments.find((garment) => garment.slug === "salwar-kameez") ?? garments[0];
 
   return (
     <>
-      <section className={styles.hero}>
-        <div className={`container ${styles.heroGrid}`}>
-          <div>
-            <h1 className={styles.heroTitle}>
-              {t.home.heroLine1} <br />
-              {t.home.heroLine2}
-            </h1>
-            <p className={styles.heroLede}>{business.intro}</p>
-
-            <div className={styles.heroActions}>
-              <Link href="/order" className="btn">
-                {t.common.startOrder}
-              </Link>
-              <Link href="/gallery" className="btn btn-outline">
-                {t.home.seeWork}
-              </Link>
-            </div>
-          </div>
-
-          {/* Decorative: the same suits are named in text below, so screen
-              readers skip this rather than hear them twice. */}
-          <div className={styles.collage} aria-hidden="true">
-            {pictured.map((src, i) => (
-              <div
-                key={src}
-                className={`${styles.frame} ${styles[`frame${i}`]}`}
-              >
-                <Illustration src={src} alt="" eager />
-              </div>
-            ))}
-            {/* A few tools left lying about the workroom. */}
-            <Icon
-              name="scissors"
-              size={46}
-              className={`${styles.tool} ${styles.toolScissors}`}
-            />
-            <Icon
-              name="spool"
-              size={42}
-              className={`${styles.tool} ${styles.toolSpool}`}
-            />
-            <Icon
-              name="button"
-              size={34}
-              className={`${styles.tool} ${styles.toolButton}`}
-            />
-          </div>
-        </div>
-      </section>
+      <SuitOpening
+        lang={lang}
+        intro={business.intro}
+        suitDays={punjabiSuit.turnaroundDays}
+      />
 
       <section className="section">
         <div className="container">

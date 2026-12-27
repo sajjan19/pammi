@@ -58,6 +58,29 @@ const en = {
     heroLine1: "Every kind of suit,",
     heroLine2: "made to fit you",
     seeWork: "See her work",
+    /** The suit being made as you scroll (components/suit-opening.tsx). */
+    opening: {
+      fabricTitle: "You bring the fabric",
+      fabricText:
+        "Pick a colour you love. Add a photo of the suit you want if you have one.",
+      measureTitle: "She measures you herself",
+      measureText: "In person in South Vancouver. You don't need a tape measure.",
+      cutTitle: "She cuts it to your size",
+      cutText: "Every piece is cut to your measurements.",
+      sewTitle: "Then she sews it for you",
+      sewText: (days: number) =>
+        `A women's Punjabi suit takes about ${days} days from your fitting.`,
+      doneTitle: "Made to fit you",
+      doneText: "Small fixes after you try it on are free.",
+      tryColour: "Try a colour",
+      colours: {
+        pink: "Pink",
+        green: "Green",
+        blue: "Blue",
+        orange: "Orange",
+        maroon: "Maroon",
+      },
+    },
     makesTitle: "What Pammi Bhenji can sew for you",
     turnaroundNote:
       "Days count from your fitting, once she has your fabric. Wedding and festival season can take longer.",
@@ -313,6 +336,27 @@ const pa: Dictionary = {
     heroLine1: "ਤੁਹਾਡੇ ਮੇਚ ਦੇ",
     heroLine2: "ਪੰਜਾਬੀ ਸੂਟ",
     seeWork: "ਕੰਮ ਦੇਖੋ",
+    opening: {
+      fabricTitle: "ਆਪਣਾ ਕੱਪੜਾ ਲਿਆਓ",
+      fabricText: "ਆਪਣੀ ਪਸੰਦ ਦਾ ਰੰਗ ਚੁਣੋ। ਫ਼ੋਟੋ ਹੋਵੇ ਤਾਂ ਲਾ ਦਿਓ।",
+      measureTitle: "ਨਾਪ ਉਹ ਆਪ ਲੈਂਦੇ ਹਨ",
+      measureText: "ਸਾਊਥ ਵੈਨਕੂਵਰ ਵਿੱਚ। ਤੁਹਾਨੂੰ ਨਾਪ ਲੈਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+      cutTitle: "ਤੁਹਾਡੇ ਨਾਪ ਦੀ ਕਟਾਈ",
+      cutText: "ਹਰ ਹਿੱਸਾ ਤੁਹਾਡੇ ਨਾਪ ਨਾਲ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ।",
+      sewTitle: "ਫਿਰ ਉਹ ਸੂਟ ਸਿਊਂਦੇ ਹਨ",
+      sewText: (days: number) =>
+        `ਪੰਜਾਬੀ ਸੂਟ ਨੂੰ ਫਿਟਿੰਗ ਤੋਂ ਲਗਭਗ ${days} ਦਿਨ ਲੱਗਦੇ ਹਨ।`,
+      doneTitle: "ਤੁਹਾਡੇ ਮੇਚ ਦਾ ਸੂਟ",
+      doneText: "ਪਾ ਕੇ ਦੇਖਣ ਤੋਂ ਬਾਅਦ ਛੋਟੀਆਂ ਤਬਦੀਲੀਆਂ ਮੁਫ਼ਤ ਹਨ।",
+      tryColour: "ਰੰਗ ਬਦਲ ਕੇ ਦੇਖੋ",
+      colours: {
+        pink: "ਗੁਲਾਬੀ",
+        green: "ਹਰਾ",
+        blue: "ਨੀਲਾ",
+        orange: "ਸੰਤਰੀ",
+        maroon: "ਮਰੂਨ",
+      },
+    },
     makesTitle: "ਪੰਮੀ ਭੈਣ ਜੀ ਤੁਹਾਡੇ ਲਈ ਕੀ ਸਿਊਂ ਸਕਦੇ ਹਨ",
     turnaroundNote:
       "ਦਿਨ ਫਿਟਿੰਗ ਤੋਂ ਗਿਣੇ ਜਾਂਦੇ ਹਨ, ਜਦੋਂ ਕੱਪੜਾ ਉਨ੍ਹਾਂ ਕੋਲ ਹੋਵੇ। ਵਿਆਹਾਂ ਅਤੇ ਤਿਉਹਾਰਾਂ ਦੇ ਮੌਸਮ ਵਿੱਚ ਵੱਧ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।",
