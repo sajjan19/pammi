@@ -421,3 +421,58 @@
   justify-content: flex-start;
   margin-top: var(--sp-5);
 }
+
+/* ── The moment an order is sent ──
+   The panel settles in, the tick pops in just after it, then the order
+   number rises into place. It plays once, when the panel appears. */
+@media (prefers-reduced-motion: no-preference) {
+  .done {
+    animation: done-in 300ms var(--ease-out) both;
+  }
+
+  .doneMark {
+    animation: mark-pop 450ms cubic-bezier(0.34, 1.56, 0.64, 1) 120ms both;
+  }
+
+  .reference {
+    animation: rise-up 300ms var(--ease-out) 220ms both;
+  }
+
+  .doneActions {
+    animation: rise-up 300ms var(--ease-out) 320ms both;
+  }
+}
+
+/* With reduced motion on: one short fade, nothing moving. */
+@media (prefers-reduced-motion: reduce) {
+  .done {
+    animation: fade-in 200ms ease both;
+  }
+}
+
+@keyframes done-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes mark-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+
+@keyframes rise-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
