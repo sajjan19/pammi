@@ -341,29 +341,21 @@
   }
 }
 
-/* Each icon lights up as the needle reaches it. */
-.steps[data-playing] .stepIcon {
-  animation: step-lit 0.5s ease-out both;
-  animation-delay: calc(var(--i) * 1.06s);
+/* Each icon lights up as the needle reaches it (data-lit is set from
+   scroll in components/steps-needle.tsx). */
+.step .stepIcon {
+  transition: transform 220ms var(--ease-out), background 220ms var(--ease-out),
+    border-color 220ms var(--ease-out);
 }
 
-@keyframes step-lit {
-  0% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.12);
-  }
-  100% {
-    transform: scale(1);
-    border-color: var(--gold);
-    background: var(--gold-soft);
-  }
+.step[data-lit] .stepIcon {
+  border-color: var(--gold);
+  background: var(--gold-soft);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .steps[data-playing] .stepIcon {
-    animation: none;
+@media (prefers-reduced-motion: no-preference) {
+  .step[data-lit] .stepIcon {
+    transform: scale(1.06);
   }
 }
 

@@ -1,6 +1,6 @@
-/* 4.4s in all: about a second to reach each step, with a short pause there,
-   then on to the end of the line (--p4). The step icons light up on the same
-   beat — see .stepIcon in app/page.module.css. */
+/* Positions are set from scroll in steps-needle.tsx. The needle moves by
+   transform; the thread grows in width or height so its stitches stay
+   evenly spaced instead of stretching. */
 
 .track {
   position: absolute;
@@ -8,12 +8,10 @@
   pointer-events: none;
 }
 
-.hidden {
-  visibility: hidden;
-}
-
 .thread {
   position: absolute;
+  left: 0;
+  top: 0;
   background-image: repeating-linear-gradient(
     var(--dir),
     var(--gold) 0 6px,
@@ -24,6 +22,8 @@
 /* A zero-size point the needle's tip sits on. */
 .needle {
   position: absolute;
+  left: 0;
+  top: 0;
   width: 0;
   height: 0;
   z-index: 2;
@@ -38,90 +38,33 @@
 
 /* ── Across a row: along the line above the steps ── */
 
-.horizontal {
+.track[data-layout="horizontal"] {
   --dir: to right;
 }
 
-.horizontal .thread {
+.track[data-layout="horizontal"] .thread {
   top: -1px;
-  left: 0;
-  height: 2px;
   width: 0;
-}
-
-.horizontal .needle {
-  top: 0;
-  left: var(--p0);
-}
-
-.horizontal.playing .thread {
-  animation: thread-x 4.4s ease-in-out forwards;
-}
-
-.horizontal.playing .needle {
-  animation: needle-x 4.4s ease-in-out forwards;
-}
-
-@keyframes needle-x {
-  0%, 6% { left: var(--p0); }
-  24%, 30% { left: var(--p1); }
-  48%, 54% { left: var(--p2); }
-  72%, 78% { left: var(--p3); }
-  100% { left: var(--p4); }
-}
-
-/* The thread runs from the very start of the line to the needle. */
-@keyframes thread-x {
-  0%, 6% { width: var(--p0); }
-  24%, 30% { width: var(--p1); }
-  48%, 54% { width: var(--p2); }
-  72%, 78% { width: var(--p3); }
-  100% { width: var(--p4); }
+  height: 2px;
 }
 
 /* ── Down a column: behind the step icons ── */
 
-.vertical {
+.track[data-layout="vertical"] {
   --dir: to bottom;
 }
 
-.vertical .thread {
+.track[data-layout="vertical"] .thread {
   left: 29px;
-  top: var(--p0);
   width: 2px;
   height: 0;
 }
 
-.vertical .needle {
+.track[data-layout="vertical"] .needle {
   left: 30px;
-  top: var(--p0);
-  transform: rotate(90deg);
 }
 
-.vertical.playing .thread {
-  animation: thread-y 4.4s ease-in-out forwards;
-}
-
-.vertical.playing .needle {
-  animation: needle-y 4.4s ease-in-out forwards;
-}
-
-@keyframes needle-y {
-  0%, 6% { top: var(--p0); }
-  24%, 30% { top: var(--p1); }
-  48%, 54% { top: var(--p2); }
-  72%, 100% { top: var(--p3); }
-}
-
-@keyframes thread-y {
-  0%, 6% { height: 0; }
-  24%, 30% { height: calc(var(--p1) - var(--p0)); }
-  48%, 54% { height: calc(var(--p2) - var(--p0)); }
-  72%, 100% { height: calc(var(--p3) - var(--p0)); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .track {
-    display: none;
-  }
+/* Hidden until measured, so nothing flashes in the corner on load. */
+.track:not([data-layout]) {
+  visibility: hidden;
 }

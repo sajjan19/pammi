@@ -10,6 +10,7 @@
    ───────────────────────────────────────────── */
 
 :root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --seam: 2px dashed var(--gold);
   /* Neutrals — the logo's cream through to near-black, tinted rose */
   --ivory: #fdf8f0;
