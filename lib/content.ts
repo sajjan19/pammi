@@ -28,8 +28,6 @@ export const business = {
    */
   shortName: "Pammi Bhenji",
   trade: "Tailoring & Alterations",
-  /** Her full name. "Pammi" is what everyone calls her. */
-  tailor: "Parmjit Kaur Sajjan",
   tagline: "Indian Suits, Stitched to Measure",
   /** Shown in the hero, the footer and search results. Keep it short. */
   intro:

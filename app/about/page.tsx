@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function AboutPage() {
   const lang = await getLang();
   const t = getDictionary(lang);
-  const { business, about } = getContent(lang);
+  const { about } = getContent(lang);
 
   const facts = (
     <>
@@ -44,7 +44,7 @@ export default async function AboutPage() {
 
   return (
     <>
-      <PageHeader title={t.about.title} lede={t.about.lede(business.tailor)} />
+      <PageHeader title={t.about.title} lede={t.about.lede} />
 
       <section className="section">
         <div className="container">
