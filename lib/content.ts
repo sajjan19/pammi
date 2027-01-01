@@ -117,7 +117,7 @@ export const about = {
    */
   photo: "/about-portrait.jpg" as string | null,
   photoAlt:
-    "An AI generated picture of a tailor in a sewing room, holding an old blue tin full of thread spools.",
+    "A tailor in a sewing room, holding an old blue tin full of thread spools.",
 };
 
 /**

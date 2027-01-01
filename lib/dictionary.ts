@@ -158,7 +158,7 @@ const en = {
     title: "Meet Pammi",
     lede: (fullName: string) =>
       `${fullName}\nਪਰਮਜੀਤ ਕੌਰ ਸੱਜਣ\nEveryone calls her Pammi Bhenji.`,
-    photoNote: "This is not actually her. The picture is AI generated.",
+    photoNote: "This isn't Pammi. We keep her real photo private.",
     factsTitle: "A little more about her",
   },
 
@@ -449,7 +449,7 @@ const pa: Dictionary = {
   about: {
     title: "ਪੰਮੀ ਜੀ ਨੂੰ ਮਿਲੋ",
     lede: (fullName: string) => `${fullName}।\nਸਾਰੇ ਉਨ੍ਹਾਂ ਨੂੰ ਪੰਮੀ ਭੈਣ ਜੀ ਕਹਿੰਦੇ ਹਨ।`,
-    photoNote: "ਇਹ ਅਸਲ ਵਿੱਚ ਉਹ ਨਹੀਂ ਹਨ। ਤਸਵੀਰ AI ਨਾਲ ਬਣਾਈ ਗਈ ਹੈ।",
+    photoNote: "ਇਹ ਪੰਮੀ ਜੀ ਨਹੀਂ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਅਸਲੀ ਫੋਟੋ ਅਸੀਂ ਨਿੱਜੀ ਰੱਖਦੇ ਹਾਂ।",
     factsTitle: "ਉਨ੍ਹਾਂ ਬਾਰੇ ਥੋੜ੍ਹਾ ਹੋਰ",
   },
 
