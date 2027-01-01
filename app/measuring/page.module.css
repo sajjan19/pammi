@@ -4,7 +4,32 @@
   display: grid;
   grid-template-columns: minmax(0, 420px) 1fr;
   gap: var(--sp-8);
-  align-items: center;
+  align-items: start;
+}
+
+/* The scene is taller than the form, so the form sticks under the header
+   for that extra stretch of scrolling. On a wide screen the points stay
+   beside it. Reduced motion: no pin, no extra space. */
+@media (prefers-reduced-motion: no-preference) {
+  /* A spacer, not padding: a sticky element only travels inside its
+     parent's content box. */
+  .scene::after {
+    content: "";
+    display: block;
+    height: 55vh;
+  }
+
+  .scene .figure {
+    position: sticky;
+    top: 96px;
+  }
+
+  @media (min-width: 821px) {
+    .points {
+      position: sticky;
+      top: 96px;
+    }
+  }
 }
 
 @media (max-width: 820px) {

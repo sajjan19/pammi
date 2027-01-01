@@ -21,8 +21,12 @@ export default async function AboutPage() {
     <>
       <h2 className={styles.factsTitle}>{t.about.factsTitle}</h2>
       <div className={styles.facts}>
-        {about.facts.map((fact) => (
-          <div key={fact.id} className={styles.fact}>
+        {about.facts.map((fact, i) => (
+          <div
+            key={fact.id}
+            className={styles.fact}
+            style={{ "--i": i } as React.CSSProperties}
+          >
             <span className={styles.icon} aria-hidden="true">
               <Icon name={fact.id} size={24} />
             </span>

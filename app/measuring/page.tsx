@@ -4,6 +4,7 @@ import { getDictionary } from "@/lib/dictionary";
 import { getLang } from "@/lib/i18n-server";
 import { DressForm } from "@/components/dress-form";
 import { Icon, type IconName } from "@/components/icon";
+import { MeasureScene } from "@/components/measure-scene";
 import { PageHeader } from "@/components/page-header";
 import styles from "./page.module.css";
 
@@ -29,12 +30,16 @@ export default async function MeasuringPage() {
       <section className="section">
         <div className="container">
           <div className={styles.layout}>
-            <figure className={styles.figure}>
-              <DressForm labels={t.measuring.figure} />
-              <figcaption className={styles.caption}>
-                {t.measuring.figure.caption}
-              </figcaption>
-            </figure>
+            {/* The form holds still for a moment as you scroll, while each
+                measurement lights up in turn. */}
+            <MeasureScene className={styles.scene}>
+              <figure className={styles.figure}>
+                <DressForm labels={t.measuring.figure} />
+                <figcaption className={styles.caption}>
+                  {t.measuring.figure.caption}
+                </figcaption>
+              </figure>
+            </MeasureScene>
 
             <div className={styles.points}>
               {t.measuring.points.map((point, i) => (
