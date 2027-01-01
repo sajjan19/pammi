@@ -16,7 +16,7 @@
   .scene::after {
     content: "";
     display: block;
-    height: 55vh;
+    height: 30vh;
   }
 
   .scene .figure {
