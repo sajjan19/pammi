@@ -164,6 +164,7 @@ const en = {
   contact: {
     title: "Get in touch",
     lede: "The order form is the quickest way. Or reach her directly.",
+    demo: "This is a demo. She isn't taking orders here.",
     email: "Email",
     phone: "Phone",
     whatsapp: "WhatsApp",
@@ -453,6 +454,7 @@ const pa: Dictionary = {
   contact: {
     title: "ਸੰਪਰਕ ਕਰੋ",
     lede: "ਆਰਡਰ ਫ਼ਾਰਮ ਸਭ ਤੋਂ ਸੌਖਾ ਤਰੀਕਾ ਹੈ। ਜਾਂ ਸਿੱਧਾ ਗੱਲ ਕਰੋ।",
+    demo: "ਇਹ ਸਿਰਫ਼ ਡੈਮੋ ਹੈ। ਇੱਥੇ ਆਰਡਰ ਨਹੀਂ ਲਏ ਜਾਂਦੇ।",
     email: "ਈਮੇਲ",
     phone: "ਫ਼ੋਨ",
     whatsapp: "ਵਟਸਐਪ",

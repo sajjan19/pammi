@@ -87,6 +87,13 @@ export default async function ContactPage() {
 
       <section className="section">
         <div className="container">
+          <p
+            className="notice notice-warn"
+            style={{ marginBottom: "var(--sp-5)" }}
+          >
+            {t.contact.demo}
+          </p>
+
           <div className={styles.grid}>
             <div>
               <TextQuote
