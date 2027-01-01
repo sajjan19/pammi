@@ -53,15 +53,20 @@ export default async function AboutPage() {
               scroll past. */}
           {about.photo ? (
             <div className={styles.intro}>
-              <figure className={styles.photo}>
-                <Image
-                  src={about.photo}
-                  alt={about.photoAlt}
-                  width={1086}
-                  height={1448}
-                  sizes="(max-width: 760px) 90vw, 360px"
-                  priority
-                />
+              <figure className={styles.portrait}>
+                <div className={styles.photo}>
+                  <Image
+                    src={about.photo}
+                    alt={about.photoAlt}
+                    width={1280}
+                    height={1600}
+                    sizes="(max-width: 760px) 90vw, 360px"
+                    priority
+                  />
+                </div>
+                <figcaption className={styles.photoNote}>
+                  {t.about.photoNote}
+                </figcaption>
               </figure>
               <div className={styles.story}>
                 {story}

@@ -74,7 +74,7 @@
 
 /* Her photo stays in view while her story and the facts scroll beside it. */
 @media (min-width: 761px) {
-  .intro .photo {
+  .portrait {
     position: sticky;
     top: 112px;
   }
@@ -85,6 +85,16 @@
     grid-template-columns: 1fr;
     gap: var(--sp-7);
   }
+}
+
+.portrait {
+  margin: 0;
+}
+
+.photoNote {
+  margin-top: var(--sp-4);
+  font-size: 0.9375rem;
+  color: var(--slate);
 }
 
 /* The photo, straight, with a row of gold stitches running just inside its

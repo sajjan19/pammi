@@ -56,7 +56,7 @@ export const aboutPa = {
     },
   } as Record<string, { title: string; body: string }>,
   photoAlt:
-    "ਪਰਮਜੀਤ ਕੌਰ ਸੱਜਣ ਆਪਣਾ ਨੀਲਾ ਬਿਸਕੁਟਾਂ ਵਾਲਾ ਡੱਬਾ ਫੜੀ, ਜੋ ਧਾਗੇ ਦੀਆਂ ਰੀਲਾਂ ਨਾਲ ਭਰਿਆ ਹੈ।",
+    "AI ਨਾਲ ਬਣਾਈ ਤਸਵੀਰ: ਸਿਲਾਈ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਧਾਗਿਆਂ ਨਾਲ ਭਰਿਆ ਨੀਲਾ ਡੱਬਾ ਫੜੀ ਇੱਕ ਦਰਜ਼ੀ।",
 };
 
 /** Keyed by garment slug — see `garments` in lib/content.ts. */

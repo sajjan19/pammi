@@ -108,15 +108,16 @@ export const about = {
     body: string;
   }[],
   /**
-   * A photo of her, in /public. Set it to null to leave it off.
+   * The About picture, in /public. Set it to null to leave it off. This one
+   * is AI generated, not her: her real photo is kept off the site on
+   * purpose, and about.photoNote in lib/dictionary.ts says so under it.
    *
    * A replacement photo should go through scripts/prepare-photo.mjs first,
-   * which strips the location data phones hide in photos. (This one was
-   * checked: it carries none.)
+   * which strips the location data phones hide in photos.
    */
-  photo: "/parmjit-photo.jpeg" as string | null,
+  photo: "/about-portrait.jpg" as string | null,
   photoAlt:
-    "Parmjit Kaur Sajjan holding her blue cookie tin, open and full of thread spools.",
+    "An AI generated picture of a tailor in a sewing room, holding an old blue tin full of thread spools.",
 };
 
 /**
