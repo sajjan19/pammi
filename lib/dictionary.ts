@@ -185,6 +185,7 @@ const en = {
   order: {
     title: "Start an order",
     lede: "About five minutes. No measuring needed.",
+    demo: "This is a demo. Orders sent here won't be made.",
 
     stepWhat: "What do you need?",
     howMany: "How many",
@@ -472,6 +473,7 @@ const pa: Dictionary = {
   order: {
     title: "ਆਰਡਰ ਦਿਓ",
     lede: "ਲਗਭਗ ਪੰਜ ਮਿੰਟ। ਨਾਪ ਦੀ ਲੋੜ ਨਹੀਂ।",
+    demo: "ਇਹ ਸਿਰਫ਼ ਡੈਮੋ ਹੈ। ਇੱਥੋਂ ਭੇਜੇ ਆਰਡਰ ਬਣਾਏ ਨਹੀਂ ਜਾਣਗੇ।",
 
     stepWhat: "ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ?",
     howMany: "ਕਿੰਨੇ",

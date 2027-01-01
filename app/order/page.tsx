@@ -27,6 +27,14 @@ export default async function OrderPage({
 
       <section className="section">
         <div className="container-narrow">
+          {/* The site is a fun project, so nobody should wait on an order. */}
+          <p
+            className="notice notice-warn"
+            style={{ marginBottom: "var(--sp-3)" }}
+          >
+            {t.order.demo}
+          </p>
+
           {/* For anyone who came here looking for an order they've already
               placed: one tap to the right page. */}
           <p className="notice" style={{ marginBottom: "var(--sp-6)" }}>
