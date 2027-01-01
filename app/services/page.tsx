@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getDictionary } from "@/lib/dictionary";
 import { getLang } from "@/lib/i18n-server";
+import { garmentGroups } from "@/lib/content";
 import { getContent } from "@/lib/localize";
 import { Icon } from "@/components/icon";
 import { Illustration } from "@/components/illustration";
@@ -28,52 +29,79 @@ export default async function ServicesPage() {
       <section className="section">
         <div className="container">
           <p className={styles.turnaroundNote}>{t.home.turnaroundNote}</p>
-          <div className={styles.list}>
-            {garments.map((garment) => (
-              <article key={garment.slug} id={garment.slug} className={styles.item}>
-                <div className={styles.art}>
-                  <Illustration src={garment.image} alt="" />
-                </div>
+          <div className={styles.groups}>
+          {garmentGroups.map((group) => {
+            const inGroup = garments.filter((g) => g.group === group);
+            if (inGroup.length === 0) return null;
+            return (
+              <section
+                key={group}
+                className={styles.group}
+                data-count={inGroup.length}
+                aria-labelledby={`group-${group}`}
+              >
+                <h2 id={`group-${group}`} className={styles.groupTitle}>
+                  {t.services.groups[group]}
+                </h2>
+                <div className={styles.list}>
+                  {inGroup.map((garment) => (
+                    <article
+                      key={garment.slug}
+                      id={garment.slug}
+                      className={styles.item}
+                    >
+                      <div className={styles.art}>
+                        <Illustration src={garment.image} alt="" />
+                      </div>
 
-                <div className={styles.body}>
-                  <ul className={styles.forWho}>
-                    {garment.forWho.map((who) => (
-                      <li key={who} className={styles.forBadge}>
-                        <Icon name={who === "everyone" ? "hanger" : who} size={16} />
-                        {t.services.forWho[who]}
-                      </li>
-                    ))}
-                  </ul>
-                  <h2 className={styles.name}>{garment.name}</h2>
-                  {garment.otherNames && (
-                    <p className={styles.alt}>
-                      {t.services.alsoCalled(garment.otherNames)}
-                    </p>
-                  )}
-                  <p className={styles.summary}>{garment.summary}</p>
-                </div>
+                      <div className={styles.body}>
+                        <ul className={styles.forWho}>
+                          {garment.forWho.map((who) => (
+                            <li key={who} className={styles.forBadge}>
+                              <Icon
+                                name={who === "everyone" ? "hanger" : who}
+                                size={16}
+                              />
+                              {t.services.forWho[who]}
+                            </li>
+                          ))}
+                        </ul>
+                        <h3 className={styles.name}>{garment.name}</h3>
+                        {garment.otherNames && (
+                          <p className={styles.alt}>
+                            {t.services.alsoCalled(garment.otherNames)}
+                          </p>
+                        )}
+                        <p className={styles.summary}>{garment.summary}</p>
+                      </div>
 
-                <aside className={styles.aside}>
-                  <div>
-                    <p className={styles.priceLabel}>{t.services.price}</p>
-                    <p className={styles.price}>
-                      {garment.price === null
-                        ? t.services.askForPrice
-                        : t.services.priceFrom(garment.price)}
-                    </p>
-                  </div>
-                  <p className={styles.turnaround}>
-                    {t.common.aboutDays(garment.turnaroundDays)}
-                  </p>
-                  <Link
-                    href={`/order?garment=${garment.slug}`}
-                    className="btn btn-outline btn-sm"
-                  >
-                    {t.services.orderThis}
-                  </Link>
-                </aside>
-              </article>
-            ))}
+                      <aside className={styles.aside}>
+                        <div>
+                          <p className={styles.priceLabel}>
+                            {t.services.price}
+                          </p>
+                          <p className={styles.price}>
+                            {garment.price === null
+                              ? t.services.askForPrice
+                              : t.services.priceFrom(garment.price)}
+                          </p>
+                        </div>
+                        <p className={styles.turnaround}>
+                          {t.common.aboutDays(garment.turnaroundDays)}
+                        </p>
+                        <Link
+                          href={`/order?garment=${garment.slug}`}
+                          className="btn btn-outline btn-sm"
+                        >
+                          {t.services.orderThis}
+                        </Link>
+                      </aside>
+                    </article>
+                  ))}
+                </div>
+              </section>
+            );
+          })}
           </div>
         </div>
       </section>

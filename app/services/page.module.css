@@ -5,41 +5,58 @@
   color: var(--slate);
 }
 
-/* A grid of cards: five across on a wide screen, two across on a tablet
-   or phone, so the ten items always fill whole rows. Picture on top, then
-   the words, then the price. */
+/* One section per kind of work, all on one shared grid: two columns on a
+   phone, four on a tablet, six on a wide screen. A small section takes only
+   the columns its cards need, so short ones sit side by side. Headings share
+   a row, which keeps the cards beneath them level. */
+.groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-7) var(--sp-3);
+}
+
+.group {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-row: span 2;
+  grid-template-columns: subgrid;
+  grid-template-rows: subgrid;
+  row-gap: var(--sp-4);
+}
+
+.group[data-count="1"] {
+  grid-column: span 1;
+}
+
+.groupTitle {
+  grid-column: 1 / -1;
+  align-self: end;
+  margin: 0;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+
+/* Picture on top, then the words, then the price. */
 .list {
   display: grid;
-  gap: var(--sp-4);
-  grid-template-columns: repeat(5, 1fr);
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  row-gap: var(--sp-4);
 }
 
-@media (min-width: 1025px) {
-  .body {
-    padding: var(--sp-4) var(--sp-4) 0;
+@media (min-width: 761px) {
+  .groups {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: var(--sp-4);
   }
 
-  .name {
-    font-size: 1.1875rem;
-  }
-
-  .summary {
-    font-size: 0.875rem;
-  }
-
-  .aside {
-    margin: var(--sp-3) var(--sp-4) var(--sp-4);
-  }
-
-  .price {
-    font-size: 1.125rem;
+  .group[data-count="3"] {
+    grid-column: span 3;
   }
 }
 
-@media (max-width: 1024px) {
-  .list {
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--sp-3);
+@media (min-width: 1200px) {
+  .groups {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 
@@ -138,6 +155,29 @@
   font-size: 0.8125rem;
   color: var(--slate);
   margin: 0;
+}
+
+/* Compact cards once there are four or more columns. */
+@media (min-width: 761px) {
+  .body {
+    padding: var(--sp-4) var(--sp-4) 0;
+  }
+
+  .name {
+    font-size: 1.125rem;
+  }
+
+  .summary {
+    font-size: 0.875rem;
+  }
+
+  .aside {
+    margin: var(--sp-3) var(--sp-4) var(--sp-4);
+  }
+
+  .price {
+    font-size: 1.125rem;
+  }
 }
 
 /* Smaller type and padding on a phone, so two cards fit side by side. */

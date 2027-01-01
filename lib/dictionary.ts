@@ -105,6 +105,13 @@ const en = {
     },
     priceFrom: (amount: number) => `From $${amount}`,
     orderThis: "Order this",
+    groups: {
+      women: "Women's suits",
+      men: "Men's",
+      kids: "Kids",
+      headwear: "Turbans, patkas & parnas",
+      repairs: "Alterations & repairs",
+    },
     goodToKnow: "Good to know",
   },
 
@@ -381,6 +388,13 @@ const pa: Dictionary = {
     },
     priceFrom: (amount: number) => `$${amount} ਤੋਂ ਸ਼ੁਰੂ`,
     orderThis: "ਇਹ ਆਰਡਰ ਕਰੋ",
+    groups: {
+      women: "ਔਰਤਾਂ ਦੇ ਸੂਟ",
+      men: "ਮਰਦਾਂ ਲਈ",
+      kids: "ਬੱਚਿਆਂ ਲਈ",
+      headwear: "ਪੱਗਾਂ, ਪਟਕੇ ਅਤੇ ਪਰਨੇ",
+      repairs: "ਆਲਟਰੇਸ਼ਨ ਅਤੇ ਮੁਰੰਮਤ",
+    },
     goodToKnow: "ਜਾਣਨ ਵਾਲੀਆਂ ਗੱਲਾਂ",
   },
 

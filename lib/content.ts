@@ -165,12 +165,14 @@ export type Garment = {
    * questions for each, because they genuinely are different conversations:
    *
    * - `stitching` — made from your fabric, to measurements she takes.
-   * - `headwear`  — turbans and patkas: you bring the cloth, she cuts and
+   * - `headwear`  — turbans, patkas and parnas: you bring the cloth, she cuts and
    *                 finishes it. No fabric choice, nothing to measure.
    * - `repair`    — a fix on a garment you already own. Needs a description
    *                 and a photo, not measurements.
    */
   kind: "stitching" | "headwear" | "repair";
+  /** Which heading it sits under on the services page. */
+  group: GarmentGroup;
   /** Who it's for — shown as small badges on the services page. */
   forWho: ("women" | "men" | "kids" | "everyone")[];
   /** Illustration shown on cards and in the order form's picker. */
@@ -183,11 +185,16 @@ export type Garment = {
   popular?: boolean;
 };
 
+/** The services page's sections, in the order they're shown. */
+export const garmentGroups = ["women", "men", "kids", "headwear", "repairs"] as const;
+export type GarmentGroup = (typeof garmentGroups)[number];
+
 export type MeasurementGroupId = "upper" | "sleeve" | "kameez" | "bottom";
 
 export const garments: Garment[] = [
   {
     slug: "salwar-kameez",
+    group: "women",
     name: "Women's Punjabi Suit",
     otherNames: "salwar kameez",
     kind: "stitching",
@@ -201,6 +208,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "patiala-suit",
+    group: "women",
     name: "Patiala Suit",
     kind: "stitching",
     forWho: ["women"],
@@ -212,6 +220,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "anarkali",
+    group: "women",
     name: "Anarkali Suit",
     kind: "stitching",
     forWho: ["women"],
@@ -223,18 +232,32 @@ export const garments: Garment[] = [
     popular: true,
   },
   {
-    slug: "sharara-palazzo",
-    name: "Sharara & Palazzo Suit",
+    slug: "sharara",
+    group: "women",
+    name: "Sharara Suit",
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/sharara-suit.jpg",
-    price: 55,
+    price: 60,
     turnaroundDays: 18,
-    summary: "Wide-legged bottoms with a short or long kameez.",
+    summary: "A short kameez with a sharara that flares out from the knee.",
+    measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
+  },
+  {
+    slug: "palazzo",
+    group: "women",
+    name: "Palazzo Suit",
+    kind: "stitching",
+    forWho: ["women"],
+    image: "/gallery/palazzo-suit.jpg",
+    price: 50,
+    turnaroundDays: 14,
+    summary: "Straight, wide palazzo pants with a long kameez.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
   },
   {
     slug: "kurti",
+    group: "women",
     name: "Kurti / Kurta",
     kind: "stitching",
     forWho: ["women", "men"],
@@ -246,6 +269,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "kurta-pyjama",
+    group: "men",
     name: "Men's Kurta Pyjama",
     otherNames: "men's Punjabi suit",
     kind: "stitching",
@@ -259,6 +283,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "kids-suits",
+    group: "kids",
     name: "Kids' Punjabi Suits",
     kind: "stitching",
     forWho: ["kids"],
@@ -270,21 +295,35 @@ export const garments: Garment[] = [
     popular: true,
   },
   {
-    slug: "turbans-patkas",
-    name: "Turbans & Patkas",
+    slug: "turbans",
+    group: "headwear",
+    name: "Turbans",
     otherNames: "pagg, dastaar",
     kind: "headwear",
-    forWho: ["men", "kids"],
+    forWho: ["men"],
     image: "/gallery/turban.jpg",
     price: 10,
     turnaroundDays: 7,
-    summary: "Men's turbans and children's patkas, from cloth you bring.",
+    summary: "Cut and finished from cloth you bring.",
     // Nothing to measure — she works from the cloth you bring and the length
     // you ask for, so the order form skips sizing entirely.
     measurementGroups: [],
   },
   {
+    slug: "patkas",
+    group: "headwear",
+    name: "Patkas",
+    kind: "headwear",
+    forWho: ["kids"],
+    image: "/gallery/childrens-patka.jpg",
+    price: 10,
+    turnaroundDays: 7,
+    summary: "Children's patkas with ties, from cloth you bring.",
+    measurementGroups: [],
+  },
+  {
     slug: "parnas",
+    group: "headwear",
     name: "Parnas",
     kind: "headwear",
     forWho: ["everyone"],
@@ -297,6 +336,7 @@ export const garments: Garment[] = [
   },
   {
     slug: "repairs",
+    group: "repairs",
     name: "Alterations & Repairs",
     kind: "repair",
     forWho: ["everyone"],
@@ -558,7 +598,7 @@ export const gallery: GalleryItem[] = [
     src: "/gallery/sharara-suit.jpg",
     alt: "A sharara suit with gold embroidery, flared gathered sharara and a sheer dupatta, on a dress form in a sewing room",
     caption: "Sharara suit",
-    garment: "sharara-palazzo",
+    garment: "sharara",
   },
   {
     src: "/gallery/kurti.jpg",
@@ -570,19 +610,19 @@ export const gallery: GalleryItem[] = [
     src: "/gallery/palazzo-suit.jpg",
     alt: "A palazzo suit with a long embroidered kameez, wide palazzo pants and a sheer dupatta, on a dress form in a sewing room",
     caption: "Palazzo suit",
-    garment: "sharara-palazzo",
+    garment: "palazzo",
   },
   {
     src: "/gallery/childrens-patka.jpg",
     alt: "A children\'s cotton patka with ties, laid flat on a sewing table beside folded patkas, scissors and a tape measure",
     caption: "Children's patkas",
-    garment: "turbans-patkas",
+    garment: "patkas",
   },
   {
     src: "/gallery/turban.jpg",
     alt: "A tied maroon turban on a sewing table beside folded turban cloth in many colours",
     caption: "Turbans",
-    garment: "turbans-patkas",
+    garment: "turbans",
   },
   {
     src: "/gallery/parnas.jpg",

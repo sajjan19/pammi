@@ -6,12 +6,19 @@
 
 /* ── Garment cards ────────────────────────── */
 
-/* All ten things she makes: five by two on a wide screen, two across on a
-   tablet or phone, so no card is ever left alone on a row. */
+/* All twelve things she makes: six by two on a wide screen, four by three on
+   a smaller one, two across on a tablet or phone, so no card is ever left
+   alone on a row. */
 .garmentGrid {
   display: grid;
   gap: var(--sp-4);
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+@media (max-width: 1199px) {
+  .garmentGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 @media (min-width: 1025px) {
