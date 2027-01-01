@@ -4,8 +4,6 @@
  *
  * It shows what *she* measures; it's not a guide for doing it yourself.
  */
-import styles from "./dress-form.module.css";
-
 export function DressForm({
   labels,
 }: {
@@ -21,7 +19,6 @@ export function DressForm({
 
   return (
     <svg
-      className={styles.form}
       viewBox="0 0 340 340"
       width="100%"
       style={{ maxWidth: 340, display: "block", margin: "0 auto" }}
@@ -49,30 +46,29 @@ export function DressForm({
       {/* A seam down the middle */}
       <path d="M168 66v186" stroke="rgba(253,248,240,0.35)" strokeWidth="1.5" strokeDasharray="4 4" />
 
-      {/* Each measurement is its tape, leader line and label together, so
-          they can light up one at a time as the form scrolls into view. */}
-      <g className={`${styles.m} ${styles.m1}`}>
-        <ellipse cx="168" cy="108" rx="62" ry="8" className={styles.tape} />
-        <path d="M106 108H70" className={styles.leader} />
-        <text x="64" y="112" textAnchor="end" style={label}>{labels.chest}</text>
-      </g>
-      <g className={`${styles.m} ${styles.m2}`}>
-        <ellipse cx="168" cy="168" rx="44" ry="6" className={styles.tape} />
-        <path d="M124 168H70" className={styles.leader} />
-        <text x="64" y="172" textAnchor="end" style={label}>{labels.waist}</text>
-      </g>
-      <g className={`${styles.m} ${styles.m3}`}>
-        <ellipse cx="168" cy="224" rx="58" ry="8" className={styles.tape} />
-        <path d="M110 224H70" className={styles.leader} />
-        <text x="64" y="228" textAnchor="end" style={label}>{labels.hips}</text>
+      {/* Tape round the chest, waist and hips */}
+      <g fill="none" stroke="var(--gold-bright)" strokeWidth="3" strokeDasharray="6 4">
+        <ellipse cx="168" cy="108" rx="62" ry="8" />
+        <ellipse cx="168" cy="168" rx="44" ry="6" />
+        <ellipse cx="168" cy="224" rx="58" ry="8" />
       </g>
 
-      {/* Length, down the right-hand side */}
-      <g className={`${styles.m} ${styles.m4}`}>
-        <path d="M252 72v178" className={styles.tape} />
-        <path d="M245 72h14M245 250h14" className={styles.leader} />
-        <text x="264" y="166" style={label}>{labels.length}</text>
+      {/* Leader lines and labels */}
+      <g stroke="var(--gold)" strokeWidth="1.5">
+        <path d="M106 108H70" />
+        <path d="M124 168H70" />
+        <path d="M110 224H70" />
       </g>
+      <text x="64" y="112" textAnchor="end" style={label}>{labels.chest}</text>
+      <text x="64" y="172" textAnchor="end" style={label}>{labels.waist}</text>
+      <text x="64" y="228" textAnchor="end" style={label}>{labels.hips}</text>
+
+      {/* Length, down the right-hand side */}
+      <g stroke="var(--gold)" strokeWidth="1.5" fill="none">
+        <path d="M252 72v178" strokeDasharray="5 4" />
+        <path d="M245 72h14M245 250h14" />
+      </g>
+      <text x="264" y="166" style={label}>{labels.length}</text>
     </svg>
   );
 }
