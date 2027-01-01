@@ -36,7 +36,7 @@ export const business = {
     "She makes all kinds of suits, mostly Indian suits for women, men and kids. Alterations on any clothes too.",
   /** What Google shows under the site's name. Say what and where. */
   searchDescription:
-    "Punjabi suits, alterations and repairs in South Vancouver, BC. Pammi Bhenji is a home-based tailor who has been sewing for 50 years.",
+    "Punjabi suits, alterations and repairs in South Vancouver, BC. Pammi Bhenji is a home-based tailor who has been sewing for 50+ years.",
   /** Shown on the Contact page and in the footer. */
   city: "South Vancouver, BC",
 
@@ -75,7 +75,7 @@ export const about = {
   /** A couple of short paragraphs about her. */
   story: [
     "Pammi grew up in Nawanshahr, Punjab, in a house full of sewing. She learned by watching her mother and her four older sisters sew.",
-    "At 18 she moved to Canada and brought it all with her. After 50 years of sewing she still makes every suit herself, one at a time, with her thread kept in an old cookie tin.",
+    "At 18 she moved to Canada and brought it all with her. After 50+ years of sewing she still makes every suit herself, one at a time, with her thread kept in an old cookie tin.",
   ],
   /**
    * Small things about her, each with a little drawing. `id` picks the

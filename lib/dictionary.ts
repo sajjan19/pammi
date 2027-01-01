@@ -55,7 +55,7 @@ const en = {
   },
 
   home: {
-    heroPlace: "Home-based in South Vancouver. Sewing for 50 years.",
+    heroPlace: "Home-based in South Vancouver. Sewing for 50+ years.",
     heroLine1: "Every kind of suit,",
     heroLine2: "made to fit you",
     seeWork: "See her work",
@@ -346,7 +346,7 @@ const pa: Dictionary = {
   },
 
   home: {
-    heroPlace: "ਸਾਊਥ ਵੈਨਕੂਵਰ ਵਿੱਚ ਘਰੋਂ ਕੰਮ। 50 ਸਾਲਾਂ ਤੋਂ ਸਿਲਾਈ।",
+    heroPlace: "ਸਾਊਥ ਵੈਨਕੂਵਰ ਵਿੱਚ ਘਰੋਂ ਕੰਮ। 50+ ਸਾਲਾਂ ਤੋਂ ਸਿਲਾਈ।",
     heroLine1: "ਤੁਹਾਡੇ ਮੇਚ ਦੇ",
     heroLine2: "ਪੰਜਾਬੀ ਸੂਟ",
     seeWork: "ਕੰਮ ਦੇਖੋ",
