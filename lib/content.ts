@@ -115,9 +115,9 @@ export const about = {
    * A replacement photo should go through scripts/prepare-photo.mjs first,
    * which strips the location data phones hide in photos.
    */
-  photo: "/about-portrait.jpg" as string | null,
+  photo: "/about-cookie-tin.jpg" as string | null,
   photoAlt:
-    "A tailor in a sewing room, holding an old blue tin full of thread spools.",
+    "A tailor in a sewing room, holding a blue cookie tin full of thread, pins and buttons.",
 };
 
 /**
