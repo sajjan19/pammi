@@ -42,6 +42,7 @@ const en = {
   },
 
   footer: {
+    nameMeaning: "Bhenji means sister in Punjabi.",
     getInTouch: "Get in touch",
     more: "More",
     checkOrder: "Check your order",
@@ -156,7 +157,7 @@ const en = {
 
   about: {
     title: "Meet Pammi",
-    lede: "Everyone calls her Pammi Bhenji.",
+    lede: "Everyone calls her Pammi Bhenji.\nBhenji (ਭੈਣ ਜੀ) is Punjabi for sister, said with respect.",
     photoNote: "This isn't Pammi. We keep her real photo private.",
     factsTitle: "A little more about her",
   },
@@ -335,6 +336,7 @@ const pa: Dictionary = {
   },
 
   footer: {
+    nameMeaning: "ਭੈਣ ਜੀ: ਸਤਿਕਾਰ ਨਾਲ ਭੈਣ ਕਹਿਣਾ।",
     getInTouch: "ਸੰਪਰਕ ਕਰੋ",
     more: "ਹੋਰ",
     checkOrder: "ਆਪਣਾ ਆਰਡਰ ਦੇਖੋ",

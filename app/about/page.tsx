@@ -6,6 +6,7 @@ import { getLang } from "@/lib/i18n-server";
 import { getContent } from "@/lib/localize";
 import { Icon } from "@/components/icon";
 import { PageHeader } from "@/components/page-header";
+import { SewnPhoto } from "@/components/sewn-photo";
 import styles from "./page.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -54,7 +55,7 @@ export default async function AboutPage() {
           {about.photo ? (
             <div className={styles.intro}>
               <figure className={styles.portrait}>
-                <div className={styles.photo}>
+                <SewnPhoto>
                   <Image
                     src={about.photo}
                     alt={about.photoAlt}
@@ -63,7 +64,7 @@ export default async function AboutPage() {
                     sizes="(max-width: 760px) 90vw, 360px"
                     priority
                   />
-                </div>
+                </SewnPhoto>
                 <figcaption className={styles.photoNote}>
                   {t.about.photoNote}
                 </figcaption>

@@ -1,0 +1,111 @@
+.photo {
+  position: relative;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Visible overflow, so the needle can poke past the edge at the corners. */
+.sewing {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.stitches {
+  fill: none;
+  stroke: var(--gold-bright);
+  stroke-width: 2;
+  stroke-dasharray: 7 5;
+}
+
+.reveal {
+  stroke-dasharray: 1;
+}
+
+.needle {
+  opacity: 0;
+  filter: drop-shadow(0 2px 2px rgba(36, 18, 26, 0.45));
+  offset-path: path(
+    "M16 10H384A6 6 0 0 1 390 16V484A6 6 0 0 1 384 490H16A6 6 0 0 1 10 484V16A6 6 0 0 1 16 10Z"
+  );
+  offset-rotate: auto;
+  offset-anchor: 0 0;
+  transform-origin: 0 0;
+}
+
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  /* Waiting to be sewn: a little crooked, with no stitches yet. */
+  .photo {
+    --sew: 5s;
+    transform: rotate(-2.5deg);
+  }
+
+  .reveal {
+    stroke-dashoffset: 1;
+  }
+
+  .photo[data-sewing] {
+    animation: settle var(--sew) ease-in-out both;
+  }
+
+  /* The needle and the thread share one timing, so they stay together. */
+  .photo[data-sewing] .reveal {
+    animation: thread var(--sew) ease-in-out both;
+  }
+
+  .photo[data-sewing] .needle {
+    animation:
+      travel var(--sew) ease-in-out both,
+      needle-shows var(--sew) linear both;
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: rotate(-2.5deg);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes thread {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes travel {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+
+@keyframes needle-shows {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  4%,
+  95% {
+    opacity: 1;
+  }
+}

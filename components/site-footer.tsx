@@ -26,6 +26,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
               </span>
             </Link>
             <p className={styles.blurb}>{business.intro}</p>
+            <p className={styles.blurb}>{t.footer.nameMeaning}</p>
           </div>
 
           <div>
