@@ -17,28 +17,25 @@
   margin: var(--sp-8) 0 var(--sp-5);
 }
 
-/* Four facts as cards that pile up as you scroll: each one sticks just
-   under the header, a little lower than the one before, and the next slides
-   over it. */
+/* Four facts, two by two — one per row on a phone. Each is a small icon
+   beside its words, rather than a big card. */
 .facts {
   display: grid;
-  gap: var(--sp-7);
-  max-width: 520px;
+  gap: var(--sp-5) var(--sp-6);
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 560px) {
+  .facts {
+    grid-template-columns: 1fr;
+  }
 }
 
 .fact {
-  position: sticky;
-  top: calc(96px + var(--i, 0) * 18px);
   display: grid;
   grid-template-columns: 48px 1fr;
   gap: var(--sp-4);
   align-items: start;
-  padding: var(--sp-5);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--gold);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
 }
 
 .icon {
