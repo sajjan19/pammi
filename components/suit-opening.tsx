@@ -478,6 +478,7 @@ export function SuitOpening({
         <Drawing />
 
         <div className={styles.say} data-part="say">
+          <span className={styles.place}>{t.home.heroPlace}</span>
           <h1 className={styles.title}>
             {t.home.heroLine1} <br />
             {t.home.heroLine2}

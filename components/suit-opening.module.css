@@ -43,6 +43,15 @@
   visibility: hidden;
 }
 
+/* Where she is and how long she has sewn, above the headline. */
+.place {
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-wrap: balance;
+  color: var(--wine);
+}
+
 .title {
   font-size: clamp(1.9rem, 8.4vw, 2.9rem);
   line-height: 1.08;

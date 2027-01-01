@@ -34,6 +34,9 @@ export const business = {
   /** Shown in the hero, the footer and search results. Keep it short. */
   intro:
     "She makes all kinds of suits, mostly Indian suits for women, men and kids. Alterations on any clothes too.",
+  /** What Google shows under the site's name. Say what and where. */
+  searchDescription:
+    "Punjabi suits, alterations and repairs in South Vancouver, BC. Pammi Bhenji is a home-based tailor who has been sewing for 50 years.",
   /** Shown on the Contact page and in the footer. */
   city: "South Vancouver, BC",
 
@@ -41,11 +44,13 @@ export const business = {
   // once she's happy for it to be public.
   showAddress: false,
   address: "TODO: address",
-  addressNote: "You'll get the address once your order is confirmed.",
+  addressNote: "She works from home. You'll get the address once your order is confirmed.",
 
   // Set any of these to null to hide them across the site.
   email: "parmjitksajjan@gmail.com" as string | null,
   phone: "672-999-3798" as string | null,
+  /** Set to false if the phone above can't get texts with photos. */
+  acceptsTexts: true,
   /** Digits only, with country code — used for the WhatsApp link. */
   whatsapp: null as string | null,
   instagram: null as string | null,
@@ -70,7 +75,7 @@ export const about = {
   /** A couple of short paragraphs about her. */
   story: [
     "Pammi grew up in Nawanshahr, Punjab, in a house full of sewing. She learned by watching her mother and her four older sisters sew.",
-    "At 18 she moved to Canada and brought it all with her. Today she sews every suit herself, one at a time, with her thread kept in an old cookie tin.",
+    "At 18 she moved to Canada and brought it all with her. After 50 years of sewing she still makes every suit herself, one at a time, with her thread kept in an old cookie tin.",
   ],
   /**
    * Small things about her, each with a little drawing. `id` picks the
@@ -128,6 +133,13 @@ export function isPlaceholder(value: string | null | undefined): boolean {
 export function whatsappUrl(): string | null {
   if (!business.whatsapp) return null;
   return `https://wa.me/${business.whatsapp.replace(/\D/g, "")}`;
+}
+
+/** Opens a text to her with a first line written; the photo is added there. */
+export function textUrl(message: string): string | null {
+  if (!business.phone || !business.acceptsTexts) return null;
+  const digits = business.phone.replace(/\D/g, "");
+  return `sms:+1${digits}?&body=${encodeURIComponent(message)}`;
 }
 
 export function instagramUrl(): string | null {

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { isPlaceholder } from "@/lib/content";
+import { isPlaceholder, textUrl } from "@/lib/content";
 import { getDictionary } from "@/lib/dictionary";
 import { getLang } from "@/lib/i18n-server";
 import { getContent } from "@/lib/localize";
@@ -13,6 +13,8 @@ export default async function Home() {
   const lang = await getLang();
   const t = getDictionary(lang);
   const { business, garments, steps } = getContent(lang);
+
+  const textHref = textUrl(t.contact.textMessage);
 
   const punjabiSuit =
     garments.find((garment) => garment.slug === "salwar-kameez") ?? garments[0];
@@ -99,6 +101,11 @@ export default async function Home() {
             <strong>{t.home.questions}</strong> {t.home.callOrEmail}
           </p>
           <div className={styles.bandContactLinks}>
+            {textHref && (
+              <a href={textHref}>
+                <Icon name="camera" size={18} /> {t.contact.textQuote}
+              </a>
+            )}
             {business.phone && (
               <a href={`tel:${business.phone.replace(/\D/g, "")}`}>
                 <Icon name="phone" size={18} /> {business.phone}

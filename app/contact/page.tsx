@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { instagramUrl, isPlaceholder, whatsappUrl } from "@/lib/content";
+import { instagramUrl, isPlaceholder, textUrl, whatsappUrl } from "@/lib/content";
 import { getDictionary } from "@/lib/dictionary";
 import { getLang } from "@/lib/i18n-server";
 import { getContent } from "@/lib/localize";
 import { Icon, type IconName } from "@/components/icon";
 import { PageHeader } from "@/components/page-header";
+import { TextQuote } from "@/components/text-quote";
 import styles from "./page.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -88,6 +89,11 @@ export default async function ContactPage() {
         <div className="container">
           <div className={styles.grid}>
             <div>
+              <TextQuote
+                href={textUrl(t.contact.textMessage)}
+                label={t.contact.textQuote}
+                hint={t.contact.textQuoteHint}
+              />
               <div className={styles.methods}>
                 {methods.map((method) => (
                   <div key={method.label} className={styles.method}>

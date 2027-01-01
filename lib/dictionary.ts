@@ -55,6 +55,7 @@ const en = {
   },
 
   home: {
+    heroPlace: "Home-based in South Vancouver. Sewing for 50 years.",
     heroLine1: "Every kind of suit,",
     heroLine2: "made to fit you",
     seeWork: "See her work",
@@ -88,7 +89,7 @@ const en = {
     bandText: "She measures you in person in South Vancouver. Ordering takes five minutes.",
     howMeasuring: "How measuring works",
     questions: "Questions?",
-    callOrEmail: "Call or email her.",
+    callOrEmail: "Text, call or email her.",
   },
 
   services: {
@@ -166,6 +167,10 @@ const en = {
     email: "Email",
     phone: "Phone",
     whatsapp: "WhatsApp",
+    textQuote: "Text a photo for a quote",
+    textQuoteHint: "Send a photo of your clothes or the suit you want.",
+    /** Written into the text for them, ready to send. */
+    textMessage: "Hi Pammi Bhenji, can I get a quote? Here is a photo.",
     whatsappLink: "Message on WhatsApp",
     instagram: "Instagram",
     area: "Area",
@@ -341,6 +346,7 @@ const pa: Dictionary = {
   },
 
   home: {
+    heroPlace: "ਸਾਊਥ ਵੈਨਕੂਵਰ ਵਿੱਚ ਘਰੋਂ ਕੰਮ। 50 ਸਾਲਾਂ ਤੋਂ ਸਿਲਾਈ।",
     heroLine1: "ਤੁਹਾਡੇ ਮੇਚ ਦੇ",
     heroLine2: "ਪੰਜਾਬੀ ਸੂਟ",
     seeWork: "ਕੰਮ ਦੇਖੋ",
@@ -372,7 +378,7 @@ const pa: Dictionary = {
     bandText: "ਪੰਮੀ ਜੀ ਸਾਊਥ ਵੈਨਕੂਵਰ ਵਿੱਚ ਆਪ ਤੁਹਾਡਾ ਨਾਪ ਲੈਂਦੇ ਹਨ। ਆਰਡਰ ਦੇਣ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਲੱਗਦੇ ਹਨ।",
     howMeasuring: "ਨਾਪ ਬਾਰੇ",
     questions: "ਕੋਈ ਸਵਾਲ?",
-    callOrEmail: "ਫ਼ੋਨ ਜਾਂ ਈਮੇਲ ਕਰੋ।",
+    callOrEmail: "ਮੈਸਜ, ਫ਼ੋਨ ਜਾਂ ਈਮੇਲ ਕਰੋ।",
   },
 
   services: {
@@ -449,6 +455,9 @@ const pa: Dictionary = {
     email: "ਈਮੇਲ",
     phone: "ਫ਼ੋਨ",
     whatsapp: "ਵਟਸਐਪ",
+    textQuote: "ਫੋਟੋ ਭੇਜ ਕੇ ਕੀਮਤ ਪੁੱਛੋ",
+    textQuoteHint: "ਆਪਣੇ ਕੱਪੜੇ ਜਾਂ ਪਸੰਦ ਦੇ ਸੂਟ ਦੀ ਫੋਟੋ ਭੇਜੋ।",
+    textMessage: "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਪੰਮੀ ਭੈਣ ਜੀ, ਕੀਮਤ ਦੱਸ ਦਿਓ ਜੀ। ਫੋਟੋ ਨਾਲ ਭੇਜ ਰਹੇ ਹਾਂ।",
     whatsappLink: "ਵਟਸਐਪ 'ਤੇ ਸੁਨੇਹਾ ਭੇਜੋ",
     instagram: "ਇੰਸਟਾਗ੍ਰਾਮ",
     area: "ਇਲਾਕਾ",

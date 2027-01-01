@@ -54,15 +54,15 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     title: {
-      default: `${business.name} — ${business.tagline}`,
+      default: `${business.name} | ${business.city}`,
       // Inner pages use the short name: browser tabs cut long titles off,
       // and "Gallery — Pammi Bhenji" survives that better.
       template: `%s — ${business.shortName}`,
     },
-    description: business.intro,
+    description: business.searchDescription,
     openGraph: {
       title: `${business.name} — ${business.tagline}`,
-      description: business.intro,
+      description: business.searchDescription,
       type: "website",
     },
   };

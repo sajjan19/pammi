@@ -2,18 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getDictionary } from "@/lib/dictionary";
 import { getLang } from "@/lib/i18n-server";
-import { garmentGroups } from "@/lib/content";
+import { garmentGroups, textUrl } from "@/lib/content";
 import { getContent } from "@/lib/localize";
 import { Icon } from "@/components/icon";
 import { Illustration } from "@/components/illustration";
 import { PageHeader } from "@/components/page-header";
+import { TextQuote } from "@/components/text-quote";
 import styles from "./page.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await getLang();
   return {
     title: getDictionary(lang).meta.services,
-    description: getContent(lang).business.intro,
+    description: getContent(lang).business.searchDescription,
   };
 }
 
@@ -31,6 +32,11 @@ export default async function ServicesPage() {
           <p className={styles.turnaroundNote}>
             {t.home.turnaroundNote} {t.services.liningNote}
           </p>
+          <TextQuote
+            href={textUrl(t.contact.textMessage)}
+            label={t.contact.textQuote}
+            hint={t.contact.textQuoteHint}
+          />
           <div className={styles.groups}>
           {garmentGroups.map((group) => {
             const inGroup = garments.filter((g) => g.group === group);

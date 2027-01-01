@@ -37,6 +37,14 @@
   border-radius: var(--radius-lg);
 }
 
+/* Room for her whole email on one line on a narrow phone. */
+@media (max-width: 560px) {
+  .method {
+    gap: var(--sp-3);
+    padding: var(--sp-4);
+  }
+}
+
 .methodLabel {
   display: inline-flex;
   align-items: center;
