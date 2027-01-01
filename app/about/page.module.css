@@ -93,8 +93,16 @@
 
 .photoNote {
   margin-top: var(--sp-4);
-  font-size: 0.9375rem;
-  color: var(--slate);
+  padding: var(--sp-3) var(--sp-4);
+  border: 2px dashed var(--gold);
+  border-radius: var(--radius-lg);
+  background: var(--gold-soft);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--wine);
 }
 
 /* The photo, straight, with a row of gold stitches running just inside its
