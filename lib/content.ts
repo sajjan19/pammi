@@ -151,10 +151,12 @@ export function instagramUrl(): string | null {
  * `price` is in whole dollars and is the *starting* price. Set it to `null`
  * to show "On request" instead of a number.
  *
- * These starting prices are set just at or below what Surrey tailors list
- * publicly (December 2026): Sohni Stitchery in Clayton charges $45 for a
- * simple suit and $75 lined; Surrey classifieds run $30 to $40. Alterations
- * follow Vancouver tailors: $15 to $30 a hem, about $30 to take in a waist.
+ * These starting prices were checked against Surrey tailors' public prices
+ * (January 2027). Sohni Stitchery: simple suit or palazzo $45, lined $75,
+ * turban sewing $10, patka $5, alterations from $10. Jasbir Tailor: suits
+ * from $40, alterations from $15. Patiala, anarkali, sharara, kurti, men's,
+ * kids' and parnas are estimates from there, as no local prices were found.
+ * Lining is $30 extra; that figure is in lib/dictionary.ts.
  */
 export type Garment = {
   slug: string;
@@ -225,7 +227,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/anarkali.jpg",
-    price: 70,
+    price: 75,
     turnaroundDays: 21,
     summary: "Fitted on top, flared from the waist.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
@@ -250,7 +252,7 @@ export const garments: Garment[] = [
     kind: "stitching",
     forWho: ["women"],
     image: "/gallery/palazzo-suit.jpg",
-    price: 50,
+    price: 45,
     turnaroundDays: 14,
     summary: "Straight, wide palazzo pants with a long kameez.",
     measurementGroups: ["upper", "sleeve", "kameez", "bottom"],
@@ -303,7 +305,7 @@ export const garments: Garment[] = [
     forWho: ["men"],
     image: "/gallery/turban.jpg",
     price: 10,
-    turnaroundDays: 7,
+    turnaroundDays: 3,
     summary: "Cut and finished from cloth you bring.",
     // Nothing to measure — she works from the cloth you bring and the length
     // you ask for, so the order form skips sizing entirely.
@@ -316,8 +318,8 @@ export const garments: Garment[] = [
     kind: "headwear",
     forWho: ["kids"],
     image: "/gallery/childrens-patka.jpg",
-    price: 10,
-    turnaroundDays: 7,
+    price: 5,
+    turnaroundDays: 3,
     summary: "Children's patkas with ties, from cloth you bring.",
     measurementGroups: [],
   },
@@ -329,7 +331,7 @@ export const garments: Garment[] = [
     forWho: ["everyone"],
     image: "/gallery/parnas.jpg",
     price: 10,
-    turnaroundDays: 7,
+    turnaroundDays: 3,
     summary: "Checked cotton parnas, cut and hemmed from cloth you bring.",
     // Like turbans: she works from your cloth, so there's nothing to measure.
     measurementGroups: [],
@@ -342,7 +344,7 @@ export const garments: Garment[] = [
     forWho: ["everyone"],
     image: "/gallery/alterations-everyday.jpg",
     price: 15,
-    turnaroundDays: 5,
+    turnaroundDays: 3,
     summary: "Take in, let out, hem or fix any clothes.",
     // Nothing to measure — a repair needs a description and a photo, and the
     // order form asks for exactly that instead.

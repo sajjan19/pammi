@@ -28,7 +28,9 @@ export default async function ServicesPage() {
 
       <section className="section">
         <div className="container">
-          <p className={styles.turnaroundNote}>{t.home.turnaroundNote}</p>
+          <p className={styles.turnaroundNote}>
+            {t.home.turnaroundNote} {t.services.liningNote}
+          </p>
           <div className={styles.groups}>
           {garmentGroups.map((group) => {
             const inGroup = garments.filter((g) => g.group === group);

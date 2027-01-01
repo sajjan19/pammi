@@ -96,6 +96,7 @@ const en = {
     lede: "Everything is made to fit you.",
     alsoCalled: (names: string) => `Also called ${names}`,
     price: "Price",
+    liningNote: "Lining is $30 extra.",
     askForPrice: "Ask for a price",
     forWho: {
       women: "Women",
@@ -195,7 +196,7 @@ const en = {
     neckline: "Neckline",
     sleeves: "Sleeves",
     lining: "Add lining",
-    liningHint: "For thin or itchy fabric.",
+    liningHint: "$30 extra. For thin or itchy fabric.",
     clothNotice: "Bring your own cloth. She cuts it to length and finishes the edges.",
     clothLabel: "Length, colour, and who it's for",
     clothPlaceholder: "e.g. 2 navy turbans for an adult",
@@ -379,6 +380,7 @@ const pa: Dictionary = {
     lede: "ਹਰ ਚੀਜ਼ ਤੁਹਾਡੇ ਮੇਚ ਦੀ ਬਣਦੀ ਹੈ।",
     alsoCalled: (names: string) => `ਇਸਨੂੰ ${names} ਵੀ ਕਹਿੰਦੇ ਹਨ`,
     price: "ਕੀਮਤ",
+    liningNote: "ਅਸਤਰ ਦੇ $30 ਵੱਧ ਲੱਗਦੇ ਹਨ।",
     askForPrice: "ਕੀਮਤ ਪੁੱਛੋ",
     forWho: {
       women: "ਔਰਤਾਂ",
@@ -477,7 +479,7 @@ const pa: Dictionary = {
     neckline: "ਗਲਾ",
     sleeves: "ਬਾਂਹ",
     lining: "ਅਸਤਰ ਲਾਓ",
-    liningHint: "ਪਤਲੇ ਜਾਂ ਚੁਭਣ ਵਾਲੇ ਕੱਪੜੇ ਲਈ।",
+    liningHint: "$30 ਵੱਧ। ਪਤਲੇ ਜਾਂ ਚੁਭਣ ਵਾਲੇ ਕੱਪੜੇ ਲਈ।",
     clothNotice: "ਆਪਣਾ ਕੱਪੜਾ ਲਿਆਓ। ਉਹ ਲੰਬਾਈ ਮੁਤਾਬਕ ਕੱਟ ਕੇ ਕਿਨਾਰੇ ਸਿਊਂ ਦਿੰਦੇ ਹਨ।",
     clothLabel: "ਲੰਬਾਈ, ਰੰਗ, ਅਤੇ ਕਿਸ ਲਈ",
     clothPlaceholder: "ਜਿਵੇਂ: ਵੱਡੇ ਲਈ 2 ਨੀਲੀਆਂ ਪੱਗਾਂ",
