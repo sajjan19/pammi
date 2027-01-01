@@ -157,7 +157,7 @@ const en = {
 
   about: {
     title: "Meet Pammi",
-    lede: "Everyone calls her Pammi Bhenji.\nBhenji (ਭੈਣ ਜੀ) is Punjabi for sister, said with respect.",
+    lede: "Everyone calls her Pammi Bhenji.\nBhenji (ਭੈਣ ਜੀ) is Punjabi for sister.",
     photoNote: "This isn't Pammi. We keep her real photo private.",
     factsTitle: "A little more about her",
   },

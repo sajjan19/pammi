@@ -48,7 +48,7 @@
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
   /* Waiting to be sewn: a little crooked, with no stitches yet. */
   .photo {
-    --sew: 5s;
+    --sew: 2.8s;
     transform: rotate(-2.5deg);
   }
 
